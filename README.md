@@ -8,7 +8,7 @@
   &nbsp;·&nbsp; <a href="https://github.com/madfires/exiles-assay/issues">Report a problem</a>
 </p>
 
-Hover an item in the game and press **Ctrl+C**. A sound tells you whether to vendor it, sell it or take a closer look, and a card shows the price and what makes it worth that much. You don't have to open the trade site for every drop.
+**Exile's Assay is a free price checker for Path of Exile 2 (PoE 2) on Windows.** Hover an item in the game and press **Ctrl+C**. A sound tells you whether to vendor it, sell it or take a closer look, and a card shows the price and what makes it worth that much. You don't have to open the trade site for every drop.
 
 <p align="center">
   <img src="docs/popup.jpg" alt="The price card over a dungeon floor: 4.0 divine for a pair of boots, with each stat and how much it adds">
@@ -78,6 +78,23 @@ It needs Windows 10 or 11 (64 bit) and the game in English. It doesn't price jew
 - It never contacts the trade site. **Search trade** opens your own browser.
 - Once an hour it gets exchange rates and unique prices from this page. They come from [poe.ninja](https://poe.ninja), which is asked once for everybody.
 - Once a day it asks GitHub whether there is a new version. It installs nothing by itself. You can turn both off.
+
+## Questions
+
+**What is a quick way to price check items in Path of Exile 2?**
+Hover the item and press Ctrl+C. Exile's Assay shows a price at once, because it works the price out on your PC and doesn't search the trade site first. When an item looks valuable, press **Search trade** on the card to compare it with live listings.
+
+**How is this different from a trade search?**
+A trade search shows what similar items are listed for right now. This app gives an instant estimate, so you can sort many drops quickly and only look up the few that matter. For an expensive item, the live listings have the last word.
+
+**Which items can it price?**
+Rare, magic (blue), normal (white) and unique weapons, armour, rings, amulets and belts. It doesn't price jewels, waystones, tablets, gems or currency.
+
+**Does it read the game or press keys for me?**
+No. It reads only what you copy to the clipboard.
+
+**Is it free?**
+Yes. There are no ads, and you don't need an account.
 
 ## Run it from the source
 
