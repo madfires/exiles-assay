@@ -88,7 +88,7 @@ Hover the item and press Ctrl+C. Exile's Assay shows a price at once, because it
 A trade search shows what similar items are listed for right now. This app gives an instant estimate, so you can sort many drops quickly and only look up the few that matter. For an expensive item, the live listings have the last word.
 
 **Which items can it price?**
-Rare, magic (blue), normal (white) and unique weapons, armour, rings, amulets and belts. It doesn't price jewels, waystones, tablets, gems or currency.
+Rare, magic (blue) and unique weapons, armour, rings, amulets and belts, and some white bases that people craft on. It doesn't price jewels, waystones, tablets, gems or currency.
 
 **Does it read the game or press keys for me?**
 No. It reads only what you copy to the clipboard.
