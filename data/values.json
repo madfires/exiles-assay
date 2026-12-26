@@ -1,0 +1,6703 @@
+{
+ "version": 2,
+ "roll": {
+  "chaos": 0.2,
+  "arrow": 0.2,
+  "proj_lv": 0.1,
+  "spell_lv": 0.1,
+  "melee_lv": 0.12,
+  "minion_lv": 0.1,
+  "trap_lv": 0.1,
+  "ele_spell_lv": 0.3,
+  "spirit": 0.3,
+  "crit": 0.5,
+  "critm": 0.5,
+  "allres": 0.6,
+  "rarity_p": 0.4,
+  "rarity_s": 0.4,
+  "lifepct": 0.12,
+  "manapct": 0.12,
+  "castspeed": 0.5,
+  "allattr": 0.4
+ },
+ "craft_cost": {
+  "Exalted Orb": 1.0,
+  "Greater Exalted Orb": 6.9,
+  "Perfect Exalted Orb": 789.0,
+  "Omen of Greater Exaltation": 4.5,
+  "Omen of Sinistral Exaltation": 12.6,
+  "Omen of Dextral Exaltation": 9.3
+ },
+ "hot": [
+  "Sirenscale Gloves",
+  "Ancestral Tiara",
+  "Sekhema Sandals",
+  "Sleek Jacket",
+  "Vile Robe",
+  "Breach Ring",
+  "Prismatic Ring",
+  "Gold Ring",
+  "Solar Amulet",
+  "Gold Amulet",
+  "Dueling Wand",
+  "Galvanic Wand",
+  "Withered Wand",
+  "Chiming Staff",
+  "Roaring Staff",
+  "Visceral Quiver",
+  "Tasalian Focus",
+  "Rattling Sceptre"
+ ],
+ "cold": {
+  "sceptre": 0.55,
+  "quiver": 0.75,
+  "focus": 0.75,
+  "helmet": 0.75,
+  "gloves": 0.75,
+  "boots": 0.75,
+  "body": 0.75,
+  "caster": 0.7,
+  "amulet": 0.8,
+  "ring": 0.8
+ },
+ "resale": {
+  "ask": {
+   "Fanatic Bow": [
+    3.6,
+    1500.0
+   ],
+   "Gemini Bow": [
+    0.7,
+    303.0
+   ],
+   "Obliterator Bow": [
+    0.7,
+    7600.0
+   ],
+   "Corsair Coat": [
+    2.2,
+    909.0
+   ],
+   "Wyrmscale Coat": [
+    3.6,
+    303.0
+   ],
+   "Austere Garb": [
+    5.8,
+    1500.0
+   ],
+   "Falconer's Jacket": [
+    0.7,
+    303.0
+   ],
+   "Feathered Raiment": [
+    0.7,
+    303.0
+   ],
+   "Sacramental Robe": [
+    0.7,
+    303.0
+   ],
+   "Warlord Cuirass": [
+    0.7,
+    303.0
+   ],
+   "Utzaal Cuirass": [
+    3.6,
+    303.0
+   ],
+   "Thane Mail": [
+    5.0,
+    29.0
+   ],
+   "Death Mail": [
+    3.6,
+    303.0
+   ],
+   "Seastorm Mantle": [
+    5.0,
+    303.0
+   ],
+   "Death Mantle": [
+    11.0,
+    303.0
+   ],
+   "Freebooter Cap": [
+    0.7,
+    303.0
+   ],
+   "Trapper Hood": [
+    0.7,
+    2000.0
+   ],
+   "Desert Cap": [
+    3.6,
+    2000.0
+   ],
+   "Grinning Mask": [
+    3.6,
+    1500.0
+   ],
+   "Soaring Mask": [
+    3.6,
+    1500.0
+   ],
+   "Faridun Mask": [
+    3.6,
+    303.0
+   ],
+   "Ancestral Tiara": [
+    0.7,
+    303.0
+   ],
+   "Kamasan Tiara": [
+    0.7,
+    303.0
+   ],
+   "Sorcerous Tiara": [
+    2.1,
+    1500.0
+   ],
+   "Imperial Greathelm": [
+    0.7,
+    3000.0
+   ],
+   "Paragon Greathelm": [
+    7.1,
+    1200.0
+   ],
+   "Masked Greathelm": [
+    7.1,
+    909.0
+   ],
+   "Gladiatorial Helm": [
+    7.1,
+    1500.0
+   ],
+   "Champion Helm": [
+    3.6,
+    303.0
+   ],
+   "Cryptic Helm": [
+    7.1,
+    1500.0
+   ],
+   "Cryptic Crown": [
+    3.6,
+    1500.0
+   ],
+   "Divine Crown": [
+    3.6,
+    21.0
+   ],
+   "Saintly Crown": [
+    7.1,
+    1500.0
+   ],
+   "Polished Bracers": [
+    0.7,
+    909.0
+   ],
+   "Barbed Bracers": [
+    3.6,
+    303.0
+   ],
+   "Grand Bracers": [
+    3.6,
+    606.0
+   ],
+   "Secured Wraps": [
+    0.7,
+    303.0
+   ],
+   "Vaal Wraps": [
+    0.7,
+    1500.0
+   ],
+   "Elegant Wraps": [
+    1.4,
+    1500.0
+   ],
+   "Sirenscale Gloves": [
+    0.7,
+    5800.0
+   ],
+   "Vaal Gloves": [
+    1.4,
+    36.0
+   ],
+   "Opulent Gloves": [
+    0.7,
+    606.0
+   ],
+   "Massive Mitts": [
+    0.7,
+    606.0
+   ],
+   "Vaal Mitts": [
+    6.5,
+    2100.0
+   ],
+   "Ornate Mitts": [
+    7.2,
+    1200.0
+   ],
+   "Blacksteel Gauntlets": [
+    0.7,
+    7600.0
+   ],
+   "Cultist Gauntlets": [
+    7.1,
+    303.0
+   ],
+   "Adherent Cuffs": [
+    2.1,
+    606.0
+   ],
+   "Gleaming Cuffs": [
+    3.6,
+    606.0
+   ],
+   "Ancient Cuffs": [
+    3.6,
+    18.0
+   ],
+   "Drakeskin Boots": [
+    1.4,
+    303.0
+   ],
+   "Dragonscale Boots": [
+    0.7,
+    303.0
+   ],
+   "Cavalry Boots": [
+    3.6,
+    3000.0
+   ],
+   "Daggerfoot Shoes": [
+    0.7,
+    5000.0
+   ],
+   "Quickslip Shoes": [
+    3.6,
+    303.0
+   ],
+   "Charmed Shoes": [
+    0.7,
+    303.0
+   ],
+   "Sekhema Sandals": [
+    0.7,
+    5000.0
+   ],
+   "Sandsworn Sandals": [
+    0.7,
+    5000.0
+   ],
+   "Luxurious Slippers": [
+    0.7,
+    1500.0
+   ],
+   "Tasalian Greaves": [
+    0.7,
+    3000.0
+   ],
+   "Vaal Greaves": [
+    0.7,
+    43.0
+   ],
+   "Ornate Greaves": [
+    3.6,
+    1500.0
+   ],
+   "Blacksteel Sabatons": [
+    0.7,
+    2100.0
+   ],
+   "Fortress Sabatons": [
+    7.1,
+    36.0
+   ],
+   "Noble Sabatons": [
+    3.6,
+    1500.0
+   ],
+   "Cryptic Leggings": [
+    1.4,
+    303.0
+   ],
+   "Warlock Leggings": [
+    3.6,
+    7.1
+   ],
+   "Apostle Leggings": [
+    7.1,
+    11.0
+   ],
+   "Desert Buckler": [
+    14.0,
+    107.0
+   ],
+   "Ancient Buckler": [
+    3.6,
+    1000.0
+   ],
+   "Blacksteel Crest Shield": [
+    3.6,
+    303.0
+   ],
+   "Vaal Crest Shield": [
+    7.1,
+    606.0
+   ],
+   "Sekheman Crest Shield": [
+    7.1,
+    303.0
+   ],
+   "Golden Targe": [
+    36.0,
+    606.0
+   ],
+   "Tawhoan Tower Shield": [
+    3.6,
+    303.0
+   ],
+   "Vaal Tower Shield": [
+    71.0,
+    3000.0
+   ],
+   "Fortress Tower Shield": [
+    24.0,
+    3000.0
+   ],
+   "Tasalian Focus": [
+    2.1,
+    0.0
+   ],
+   "Sacred Focus": [
+    0.7,
+    0.0
+   ],
+   "Leyline Focus": [
+    3.6,
+    0.0
+   ],
+   "Siege Crossbow": [
+    3.6,
+    3000.0
+   ],
+   "Elegant Crossbow": [
+    14.0,
+    303.0
+   ]
+  },
+  "median": {
+   "Infernal Crossbow": [
+    8.2,
+    50.9,
+    51.2
+   ],
+   "Intricate Crossbow": [
+    4.6,
+    15.0,
+    27.7
+   ],
+   "Desolate Crossbow": [
+    2.2,
+    9.5,
+    22.2
+   ],
+   "Dedalian Crossbow": [
+    2.5,
+    2.9,
+    5.0
+   ],
+   "Gemini Crossbow": [
+    3.5,
+    3.2,
+    6.4
+   ],
+   "Siege Crossbow": [
+    2.6,
+    3.9,
+    13.5
+   ],
+   "Elegant Crossbow": [
+    5.8,
+    7.4,
+    12.7
+   ],
+   "Extravagant Crossbow": [
+    2.5,
+    1.4,
+    17.1
+   ],
+   "Engraved Crossbow": [
+    6.0,
+    12.4,
+    15.1
+   ],
+   "Volant Quiver": [
+    49.9,
+    8.8,
+    298.0
+   ],
+   "Two-Point Quiver": [
+    6.3,
+    37.7,
+    91.8
+   ],
+   "Toxic Quiver": [
+    58.9,
+    37.0,
+    71.5
+   ],
+   "Visceral Quiver": [
+    7.0,
+    18.3,
+    69.9
+   ],
+   "Blunt Quiver": [
+    8.5,
+    8.7,
+    56.2
+   ],
+   "Primed Quiver": [
+    3.4,
+    13.6,
+    50.7
+   ],
+   "Fire Quiver": [
+    14.1,
+    7.7,
+    23.2
+   ],
+   "Broadhead Quiver": [
+    2.8,
+    8.9,
+    5.9
+   ]
+  },
+  "white": {
+   "Utility Belt": {
+    "any": 10.0
+   },
+   "Heavy Belt": {
+    "any": 23,
+    "82": 46
+   },
+   "Golden Charm": {
+    "any": 23
+   },
+   "Tribal Mask": {
+    "any": 0.5
+   },
+   "Silver Charm": {
+    "any": 3.0
+   },
+   "Stellar Amulet": {
+    "any": 1.0,
+    "82": 69
+   },
+   "Sapphire Ring": {
+    "any": 0.0
+   },
+   "Gold Ring": {
+    "82": 253,
+    "81": 35,
+    "80": 23
+   },
+   "Prismatic Ring": {
+    "82": 69
+   },
+   "Amethyst Ring": {
+    "82": 23
+   },
+   "Solar Amulet": {
+    "82": 81
+   },
+   "Gold Amulet": {
+    "82": 207
+   },
+   "Siphoning Wand": {
+    "82": 2.0,
+    "more": 115
+   },
+   "Attuned Wand": {
+    "82": 2.0
+   },
+   "Dueling Wand": {
+    "82": 3.0
+   },
+   "Greatsword": {
+    "82": 461,
+    "more": 16604,
+    "81": 58
+   },
+   "Gemini Bow": {
+    "82": 12.0,
+    "more": 69
+   },
+   "Sekhema Sandals": {
+    "82": 127,
+    "more": 15095
+   },
+   "Toxic Quiver": {
+    "any": 0.5,
+    "80": 1.0,
+    "81": 3.0,
+    "82": 11.0
+   },
+   "Volant Quiver": {
+    "any": 1.0,
+    "80": 4.0,
+    "81": 2.0
+   },
+   "Fire Quiver": {
+    "any": 0.5,
+    "80": 3.0
+   }
+  },
+  "white_quiver": {
+   "any": 0.5,
+   "80": 3.0,
+   "81": 3.0,
+   "82": 11.0
+  },
+  "white_rate": 301.9,
+  "white_jewel": 69
+ },
+ "shrink": 0.85,
+ "ref_rate": {
+  "ex": 300,
+  "chaos": 24.6
+ },
+ "slots": {
+  "ring": {
+   "base": 0.337,
+   "sigma": 0.8,
+   "mods": {
+    "life": [
+     4.64,
+     "s"
+    ],
+    "mana": [
+     1.61,
+     "s"
+    ],
+    "evasion_g": [
+     1.4,
+     "m"
+    ],
+    "phys": [
+     6.9,
+     "m"
+    ],
+    "fired": [
+     4.81,
+     "s"
+    ],
+    "coldd": [
+     4.57,
+     "s"
+    ],
+    "lightd": [
+     3.4,
+     "m"
+    ],
+    "firep": [
+     2.1,
+     "m"
+    ],
+    "coldp": [
+     1.7,
+     "m"
+    ],
+    "lightp": [
+     1.9,
+     "m"
+    ],
+    "chaosp": [
+     2.2,
+     "m"
+    ],
+    "accuracy": [
+     0.9,
+     "m"
+    ],
+    "rarity_p": [
+     2.17,
+     "s"
+    ],
+    "lifekill": [
+     1.1,
+     "m"
+    ],
+    "liferegen": [
+     0.9,
+     "m"
+    ],
+    "manakill": [
+     1.0,
+     "m"
+    ],
+    "manaregen": [
+     1.62,
+     "s"
+    ],
+    "lr_mana": [
+     1.1,
+     "m"
+    ],
+    "lifeleech": [
+     1.4,
+     "m"
+    ],
+    "manaleech": [
+     1.0,
+     "m"
+    ],
+    "castspeed": [
+     2.77,
+     "s"
+    ],
+    "fire": [
+     4.53,
+     "s"
+    ],
+    "cold": [
+     4.81,
+     "s"
+    ],
+    "light": [
+     3.97,
+     "s"
+    ],
+    "allres": [
+     4.35,
+     "s"
+    ],
+    "chaos": [
+     7.5,
+     "m"
+    ],
+    "allattr": [
+     1.8,
+     "m"
+    ],
+    "dex": [
+     1.6,
+     "m"
+    ],
+    "int": [
+     1.84,
+     "s"
+    ],
+    "str": [
+     1.9,
+     "m"
+    ],
+    "rarity_s": [
+     2.5,
+     "s"
+    ],
+    "spell_lv": [
+     5.0,
+     "j"
+    ],
+    "spelldmg": [
+     1.5,
+     "s"
+    ],
+    "curse": [
+     1.5,
+     "j"
+    ],
+    "arcane": [
+     1.4,
+     "j"
+    ],
+    "minion_dmg": [
+     1.29,
+     "s"
+    ],
+    "reserv": [
+     2.5,
+     "j"
+    ],
+    "storm_exposure": [
+     2.0,
+     "j"
+    ],
+    "spellcrit": [
+     1.7,
+     "j"
+    ],
+    "spellcritm": [
+     1.7,
+     "j"
+    ],
+    "spellaoe": [
+     1.4,
+     "j"
+    ],
+    "manacost": [
+     1.02,
+     "s"
+    ],
+    "minion_as": [
+     1.5,
+     "j"
+    ],
+    "minion_hit": [
+     1.5,
+     "j"
+    ],
+    "minion_res": [
+     0.99,
+     "s"
+    ],
+    "minion_life": [
+     1.02,
+     "s"
+    ],
+    "minion_crit": [
+     1.22,
+     "s"
+    ],
+    "minion_critm": [
+     1.4,
+     "j"
+    ],
+    "dual_chaos": [
+     3.0,
+     "j"
+    ],
+    "dual_attr": [
+     1.79,
+     "s"
+    ],
+    "cdr": [
+     1.6,
+     "j"
+    ],
+    "skillspeed": [
+     1.8,
+     "j"
+    ],
+    "?ShockMagnitudeIfConsumedFrenzyChargeRecently": [
+     1.33,
+     "s"
+    ]
+   },
+   "title": "Rings",
+   "attr": 0,
+   "fixes": [
+    {
+     "need": [
+      [
+       [
+        "minion_dmg"
+       ],
+       1,
+       19
+      ],
+      [
+       [
+        "minion_life"
+       ],
+       1,
+       19
+      ]
+     ],
+     "x": 5.0
+    },
+    {
+     "need": [
+      [
+       [
+        "minion_dmg"
+       ],
+       1,
+       25
+      ],
+      [
+       [
+        "minion_life"
+       ],
+       1,
+       23
+      ]
+     ],
+     "x": 5.0
+    },
+    {
+     "need": [
+      [
+       [
+        "castspeed"
+       ],
+       1,
+       0
+      ]
+     ],
+     "no": [
+      "minion_dmg",
+      "spelldmg"
+     ],
+     "x": 0.45
+    },
+    {
+     "need": [
+      [
+       [
+        "fire",
+        "cold",
+        "light"
+       ],
+       3,
+       20
+      ],
+      [
+       [
+        "life"
+       ],
+       1,
+       90
+      ]
+     ],
+     "x": 2.5
+    },
+    {
+     "need": [
+      [
+       [
+        "spelldmg"
+       ],
+       1,
+       22
+      ],
+      [
+       [
+        "castspeed"
+       ],
+       1,
+       13
+      ]
+     ],
+     "x": 10.0
+    },
+    {
+     "need": [
+      [
+       [
+        "spelldmg"
+       ],
+       1,
+       22
+      ],
+      [
+       [
+        "spellcrit"
+       ],
+       1,
+       20
+      ]
+     ],
+     "no": [
+      "castspeed"
+     ],
+     "x": 10.0
+    },
+    {
+     "need": [
+      [
+       [
+        "phys",
+        "fired",
+        "coldd",
+        "lightd"
+       ],
+       3,
+       0
+      ]
+     ],
+     "x": 4.0
+    }
+   ],
+   "steep": {
+    "below": 60,
+    "power": 1.4,
+    "no": [
+     [
+      [
+       "spelldmg",
+       "minion_dmg"
+      ],
+      1
+     ]
+    ]
+   },
+   "top": {
+    "allres": 1.26,
+    "castspeed": 1.77,
+    "chaosp": 1.19,
+    "coldp": 1.19,
+    "fire": 1.29,
+    "fired": 1.24,
+    "int": 1.25,
+    "life": 1.5,
+    "lifekill": 1.22,
+    "light": 1.23,
+    "mana": 1.15,
+    "manaregen": 1.38,
+    "rarity_p": 1.55,
+    "rarity_s": 1.99,
+    "str": 1.18
+   },
+   "build": 0.094
+  },
+  "amulet": {
+   "base": 0.352,
+   "sigma": 0.85,
+   "mods": {
+    "life": [
+     2.5,
+     "m"
+    ],
+    "lifepct": [
+     1.5,
+     "m"
+    ],
+    "mana": [
+     1.86,
+     "s"
+    ],
+    "manapct": [
+     1.3,
+     "m"
+    ],
+    "armourp_g": [
+     1.3,
+     "m"
+    ],
+    "evasionp_g": [
+     1.1,
+     "m"
+    ],
+    "es_g": [
+     2.05,
+     "s"
+    ],
+    "esp_g": [
+     2.72,
+     "s"
+    ],
+    "spelldmg": [
+     1.4,
+     "m"
+    ],
+    "accuracy": [
+     1.2,
+     "m"
+    ],
+    "rarity_p": [
+     1.5,
+     "m"
+    ],
+    "spirit": [
+     9.27,
+     "s"
+    ],
+    "liferegen": [
+     1.1,
+     "m"
+    ],
+    "recoup_life": [
+     0.7,
+     "m"
+    ],
+    "recoup_mana": [
+     1.2,
+     "m"
+    ],
+    "manaregen": [
+     1.2,
+     "m"
+    ],
+    "critm": [
+     1.7,
+     "m"
+    ],
+    "melee_lv": [
+     9.67,
+     "s"
+    ],
+    "castspeed": [
+     1.6,
+     "m"
+    ],
+    "spell_lv": [
+     25.12,
+     "s"
+    ],
+    "crit": [
+     4.2,
+     "m"
+    ],
+    "minion_lv": [
+     13.15,
+     "s"
+    ],
+    "fire": [
+     3.65,
+     "s"
+    ],
+    "cold": [
+     2.2,
+     "m"
+    ],
+    "light": [
+     2.3,
+     "m"
+    ],
+    "allres": [
+     4.1,
+     "m"
+    ],
+    "chaos": [
+     4.8,
+     "m"
+    ],
+    "allattr": [
+     4.2,
+     "m"
+    ],
+    "dex": [
+     1.6,
+     "m"
+    ],
+    "int": [
+     1.69,
+     "s"
+    ],
+    "str": [
+     2.5,
+     "m"
+    ],
+    "rarity_s": [
+     1.5,
+     "m"
+    ],
+    "proj_lv": [
+     33.65,
+     "s"
+    ],
+    "trap_lv": [
+     7.8,
+     "m"
+    ],
+    "all_lv": [
+     22.0,
+     "j"
+    ],
+    "all_q": [
+     5.0,
+     "j"
+    ],
+    "aura": [
+     1.8,
+     "j"
+    ],
+    "alldef": [
+     3.59,
+     "s"
+    ],
+    "herald": [
+     1.5,
+     "j"
+    ],
+    "dual_chaos": [
+     3.0,
+     "j"
+    ],
+    "dual_attr": [
+     1.4,
+     "j"
+    ],
+    "cdr": [
+     1.6,
+     "j"
+    ],
+    "skillspeed": [
+     1.8,
+     "j"
+    ],
+    "?ConquerorsUnleash": [
+     1.29,
+     "s"
+    ]
+   },
+   "title": "Amulets",
+   "attr": 0,
+   "steep": {
+    "below": 75,
+    "power": 1.8,
+    "no": [
+     [
+      [
+       "melee_lv",
+       "proj_lv",
+       "minion_lv",
+       "spell_lv"
+      ],
+      2
+     ]
+    ]
+   },
+   "fixes": [
+    {
+     "need": [
+      [
+       [
+        "melee_lv"
+       ],
+       1,
+       2
+      ]
+     ],
+     "x": 6.0
+    },
+    {
+     "need": [
+      [
+       [
+        "melee_lv"
+       ],
+       1,
+       3
+      ]
+     ],
+     "x": 12.0
+    },
+    {
+     "need": [
+      [
+       [
+        "spirit"
+       ],
+       1,
+       1
+      ]
+     ],
+     "no": [
+      "melee_lv",
+      "proj_lv",
+      "minion_lv",
+      "spell_lv",
+      "ele_spell_lv",
+      "chaos_spell_lv",
+      "esp_g"
+     ],
+     "x": 0.4
+    },
+    {
+     "need": [
+      [
+       [
+        "spell_lv"
+       ],
+       1,
+       2
+      ]
+     ],
+     "x": 2.0
+    }
+   ],
+   "peak": [
+    [
+     "spirit",
+     50,
+     37,
+     "Sellers ask about 4 times what they ask for +49."
+    ]
+   ],
+   "top": {
+    "armourp_g": 1.27,
+    "esp_g": 1.28,
+    "evasionp_g": 1.51,
+    "manaregen": 1.26,
+    "melee_lv": 1.31,
+    "minion_lv": 1.58,
+    "proj_lv": 1.3,
+    "recoup_life": 1.5,
+    "spell_lv": 1.16,
+    "spirit": 4.36
+   },
+   "build": 0.181,
+   "early": 0.053
+  },
+  "belt": {
+   "base": 0.2,
+   "sigma": 0.8,
+   "mods": {
+    "flask_life": [
+     1.3,
+     "m"
+    ],
+    "life": [
+     3.1,
+     "m"
+    ],
+    "mana": [
+     1.0,
+     "m"
+    ],
+    "flask_mana": [
+     1.0,
+     "m"
+    ],
+    "armour_g": [
+     1.4,
+     "m"
+    ],
+    "thorns": [
+     0.8,
+     "m"
+    ],
+    "charm_dur": [
+     1.0,
+     "m"
+    ],
+    "flask_gen": [
+     1.2,
+     "m"
+    ],
+    "liferegen": [
+     1.0,
+     "m"
+    ],
+    "charm_gain": [
+     1.0,
+     "m"
+    ],
+    "charm_used": [
+     0.9,
+     "m"
+    ],
+    "fire": [
+     5.9,
+     "m"
+    ],
+    "cold": [
+     6.0,
+     "m"
+    ],
+    "light": [
+     4.8,
+     "m"
+    ],
+    "chaos": [
+     8.3,
+     "m"
+    ],
+    "str": [
+     3.8,
+     "m"
+    ],
+    "stun": [
+     1.2,
+     "m"
+    ],
+    "flask_gain": [
+     0.9,
+     "m"
+    ],
+    "flask_used": [
+     1.0,
+     "m"
+    ],
+    "es_g": [
+     1.7,
+     "j"
+    ],
+    "mind": [
+     1.5,
+     "j"
+    ],
+    "charm_slot": [
+     2.0,
+     "j"
+    ],
+    "ringbonus": [
+     3.0,
+     "j"
+    ],
+    "minion_lv": [
+     3.0,
+     "j"
+    ],
+    "spellcdr": [
+     1.4,
+     "j"
+    ],
+    "minion_revive": [
+     1.3,
+     "j"
+    ],
+    "manaregen": [
+     1.1,
+     "j"
+    ],
+    "dual_chaos": [
+     4.0,
+     "j"
+    ],
+    "dual_attr": [
+     1.4,
+     "j"
+    ]
+   },
+   "title": "Belts",
+   "attr": 0,
+   "fixes": [
+    {
+     "need": [
+      [
+       [
+        "fire",
+        "cold",
+        "light"
+       ],
+       3,
+       25
+      ],
+      [
+       [
+        "life"
+       ],
+       1,
+       110
+      ]
+     ],
+     "x": 11.0
+    }
+   ],
+   "steep": {
+    "below": 10,
+    "power": 2.0
+   }
+  },
+  "boots": {
+   "base": 0.533,
+   "sigma": 0.8,
+   "mods": {
+    "life": [
+     1.67,
+     "s"
+    ],
+    "mana": [
+     0.96,
+     "s"
+    ],
+    "flat_def": [
+     1.77,
+     "s"
+    ],
+    "pct_def": [
+     2.21,
+     "s"
+    ],
+    "hyb_stun": [
+     1.1,
+     "m"
+    ],
+    "ms": [
+     1.85,
+     "s"
+    ],
+    "liferegen": [
+     1.0,
+     "m"
+    ],
+    "es_recharge": [
+     1.1,
+     "m"
+    ],
+    "red_chill": [
+     1.3,
+     "m"
+    ],
+    "red_freeze": [
+     1.0,
+     "m"
+    ],
+    "red_shock": [
+     1.1,
+     "m"
+    ],
+    "fire": [
+     4.6,
+     "m"
+    ],
+    "cold": [
+     3.74,
+     "s"
+    ],
+    "light": [
+     3.8,
+     "s"
+    ],
+    "chaos": [
+     4.89,
+     "s"
+    ],
+    "int": [
+     1.7,
+     "m"
+    ],
+    "stun": [
+     1.1,
+     "m"
+    ],
+    "rarity_s": [
+     2.21,
+     "s"
+    ],
+    "attreq": [
+     1.0,
+     "m"
+    ],
+    "dex": [
+     1.5,
+     "x"
+    ],
+    "str": [
+     1.5,
+     "x"
+    ],
+    "deflect": [
+     1.5,
+     "x"
+    ],
+    "dual_chaos": [
+     3.6,
+     "x"
+    ],
+    "dual_attr": [
+     1.4,
+     "x"
+    ],
+    "dodge": [
+     1.3,
+     "j"
+    ],
+    "slowpot": [
+     1.82,
+     "s"
+    ],
+    "?CannotBeFrozen": [
+     1.37,
+     "s"
+    ],
+    "?ConquerorsDecompose": [
+     1.45,
+     "s"
+    ],
+    "?ImmuneToChill": [
+     2.46,
+     "s"
+    ]
+   },
+   "title": "Boots",
+   "attr": 1,
+   "missing": {
+    "ms": 0.5
+   },
+   "steep": {
+    "below": 700,
+    "power": 1.9
+   },
+   "fixes": [
+    {
+     "need": [
+      [
+       [
+        "ms"
+       ],
+       1,
+       30
+      ],
+      [
+       [
+        "life"
+       ],
+       1,
+       40
+      ]
+     ],
+     "x": 1.65
+    }
+   ],
+   "top": {
+    "cold": 1.4,
+    "fire": 1.45,
+    "flat_def": 1.29,
+    "hyb_stun": 1.21,
+    "int": 1.14,
+    "mana": 1.2,
+    "ms": 1.94,
+    "pct_def": 1.18,
+    "rarity_s": 1.66,
+    "stun": 1.49
+   },
+   "def": [
+    0.599,
+    1.47,
+    -0.643
+   ]
+  },
+  "gloves": {
+   "base": 0.205,
+   "sigma": 0.8,
+   "mods": {
+    "life": [
+     2.5,
+     "m"
+    ],
+    "mana": [
+     1.43,
+     "s"
+    ],
+    "flat_def": [
+     2.3,
+     "m"
+    ],
+    "pct_def": [
+     1.4,
+     "m"
+    ],
+    "hyb_life": [
+     1.1,
+     "m"
+    ],
+    "phys": [
+     2.61,
+     "s"
+    ],
+    "fired": [
+     3.1,
+     "s"
+    ],
+    "coldd": [
+     2.3,
+     "m"
+    ],
+    "lightd": [
+     2.11,
+     "s"
+    ],
+    "accuracy": [
+     0.9,
+     "m"
+    ],
+    "lifekill": [
+     1.08,
+     "s"
+    ],
+    "manakill": [
+     0.9,
+     "m"
+    ],
+    "deflect": [
+     1.4,
+     "m"
+    ],
+    "attackspeed": [
+     3.7,
+     "m"
+    ],
+    "lifehit": [
+     0.9,
+     "m"
+    ],
+    "lifeleech": [
+     1.2,
+     "m"
+    ],
+    "manaleech": [
+     1.2,
+     "m"
+    ],
+    "melee_lv": [
+     6.6,
+     "m"
+    ],
+    "crit": [
+     2.5,
+     "m"
+    ],
+    "fire": [
+     2.98,
+     "s"
+    ],
+    "cold": [
+     3.29,
+     "s"
+    ],
+    "light": [
+     3.46,
+     "s"
+    ],
+    "chaos": [
+     5.49,
+     "s"
+    ],
+    "dex": [
+     1.4,
+     "m"
+    ],
+    "rarity_s": [
+     1.3,
+     "m"
+    ],
+    "attreq": [
+     0.84,
+     "s"
+    ],
+    "str": [
+     1.4,
+     "x"
+    ],
+    "int": [
+     1.16,
+     "s"
+    ],
+    "dual_chaos": [
+     2.6,
+     "x"
+    ],
+    "dual_attr": [
+     1.3,
+     "x"
+    ],
+    "es_recharge": [
+     1.1,
+     "x"
+    ],
+    "ailment": [
+     1.4,
+     "j"
+    ],
+    "cast_full": [
+     1.4,
+     "j"
+    ],
+    "manacost": [
+     1.2,
+     "j"
+    ],
+    "frenzyspeed": [
+     1.5,
+     "j"
+    ],
+    "critm": [
+     1.8,
+     "j"
+    ]
+   },
+   "title": "Gloves",
+   "attr": 1,
+   "fixes": [
+    {
+     "need": [
+      [
+       [
+        "attackspeed"
+       ],
+       1,
+       0
+      ]
+     ],
+     "no": [
+      "melee_lv"
+     ],
+     "x": 0.25
+    },
+    {
+     "need": [
+      [
+       [
+        "attackspeed"
+       ],
+       1,
+       0
+      ],
+      [
+       [
+        "phys",
+        "fired",
+        "coldd",
+        "lightd"
+       ],
+       1,
+       0
+      ]
+     ],
+     "no": [
+      "melee_lv"
+     ],
+     "x": 1.85
+    },
+    {
+     "need": [
+      [
+       [
+        "attackspeed"
+       ],
+       1,
+       0
+      ],
+      [
+       [
+        "phys",
+        "fired",
+        "coldd",
+        "lightd"
+       ],
+       2,
+       0
+      ]
+     ],
+     "no": [
+      "melee_lv"
+     ],
+     "x": 1.5
+    },
+    {
+     "need": [
+      [
+       [
+        "attackspeed"
+       ],
+       1,
+       0
+      ],
+      [
+       [
+        "phys",
+        "fired",
+        "coldd",
+        "lightd"
+       ],
+       2,
+       0
+      ],
+      [
+       [
+        "life"
+       ],
+       1,
+       110
+      ]
+     ],
+     "no": [
+      "melee_lv"
+     ],
+     "x": 5.3
+    },
+    {
+     "need": [
+      [
+       [
+        "crit"
+       ],
+       1,
+       0
+      ],
+      [
+       [
+        "phys",
+        "fired",
+        "coldd",
+        "lightd"
+       ],
+       1,
+       0
+      ]
+     ],
+     "no": [
+      "attackspeed",
+      "melee_lv"
+     ],
+     "x": 0.5
+    },
+    {
+     "need": [
+      [
+       [
+        "crit"
+       ],
+       1,
+       0
+      ],
+      [
+       [
+        "attackspeed"
+       ],
+       1,
+       0
+      ],
+      [
+       [
+        "phys",
+        "fired",
+        "coldd",
+        "lightd"
+       ],
+       1,
+       0
+      ],
+      [
+       [
+        "life"
+       ],
+       1,
+       80
+      ]
+     ],
+     "no": [
+      "melee_lv"
+     ],
+     "x": 10.0
+    },
+    {
+     "need": [
+      [
+       [
+        "melee_lv"
+       ],
+       1,
+       2
+      ]
+     ],
+     "x": 1.7
+    }
+   ],
+   "top": {
+    "attreq": 1.44,
+    "cold": 1.29,
+    "crit": 1.49,
+    "flat_def": 1.26,
+    "hyb_life": 1.94,
+    "light": 1.19,
+    "mana": 1.16,
+    "pct_def": 1.3,
+    "rarity_s": 1.45
+   },
+   "def": [
+    2.281,
+    1.808,
+    0.754
+   ]
+  },
+  "helmet": {
+   "base": 0.442,
+   "sigma": 0.8,
+   "mods": {
+    "life": [
+     2.07,
+     "s"
+    ],
+    "mana": [
+     1.0,
+     "m"
+    ],
+    "flat_def": [
+     2.15,
+     "s"
+    ],
+    "pct_def": [
+     3.08,
+     "s"
+    ],
+    "hyb_mana": [
+     1.4,
+     "m"
+    ],
+    "hyb_life": [
+     2.05,
+     "s"
+    ],
+    "accuracy": [
+     1.0,
+     "m"
+    ],
+    "rarity_p": [
+     1.6,
+     "m"
+    ],
+    "liferegen": [
+     1.0,
+     "m"
+    ],
+    "es_recharge": [
+     1.3,
+     "m"
+    ],
+    "lr_acc": [
+     1.1,
+     "m"
+    ],
+    "crit": [
+     2.8,
+     "m"
+    ],
+    "minion_lv": [
+     2.6,
+     "m"
+    ],
+    "fire": [
+     3.3,
+     "m"
+    ],
+    "cold": [
+     3.2,
+     "m"
+    ],
+    "light": [
+     3.28,
+     "s"
+    ],
+    "chaos": [
+     5.57,
+     "s"
+    ],
+    "int": [
+     1.9,
+     "m"
+    ],
+    "rarity_s": [
+     1.94,
+     "s"
+    ],
+    "attreq": [
+     0.8,
+     "m"
+    ],
+    "str": [
+     1.6,
+     "x"
+    ],
+    "dex": [
+     1.6,
+     "x"
+    ],
+    "deflect": [
+     1.5,
+     "x"
+    ],
+    "dual_chaos": [
+     3.6,
+     "x"
+    ],
+    "dual_attr": [
+     1.4,
+     "x"
+    ],
+    "spiritres": [
+     2.4,
+     "j"
+    ],
+    "arcane": [
+     1.3,
+     "j"
+    ],
+    "presence": [
+     1.2,
+     "j"
+    ],
+    "manacost": [
+     1.3,
+     "j"
+    ],
+    "lifecost": [
+     1.2,
+     "j"
+    ]
+   },
+   "title": "Helmets",
+   "attr": 1,
+   "plenty": 0.5,
+   "steep": {
+    "below": 300,
+    "power": 1.6,
+    "no": [
+     [
+      [
+       "minion_lv"
+      ],
+      2
+     ]
+    ]
+   },
+   "fixes": [
+    {
+     "need": [
+      [
+       [
+        "minion_lv"
+       ],
+       1,
+       2
+      ],
+      [
+       [
+        "fire",
+        "cold",
+        "light"
+       ],
+       2,
+       20
+      ],
+      [
+       [
+        "life"
+       ],
+       1,
+       60
+      ]
+     ],
+     "x": 2.5
+    }
+   ],
+   "top": {
+    "cold": 1.22,
+    "flat_def": 1.31,
+    "hyb_mana": 1.3,
+    "mana": 1.31,
+    "rarity_s": 1.37
+   },
+   "def": [
+    -0.631,
+    1.43,
+    1.965
+   ]
+  },
+  "body": {
+   "base": 0.641,
+   "sigma": 0.8,
+   "mods": {
+    "life": [
+     1.9,
+     "m"
+    ],
+    "flat_def": [
+     1.2,
+     "s"
+    ],
+    "pct_def": [
+     1.18,
+     "s"
+    ],
+    "hyb_base": [
+     1.23,
+     "s"
+    ],
+    "hyb_life": [
+     0.85,
+     "s"
+    ],
+    "thorns": [
+     0.6,
+     "m"
+    ],
+    "spirit": [
+     3.3,
+     "s"
+    ],
+    "liferegen": [
+     1.0,
+     "m"
+    ],
+    "deflect": [
+     1.8,
+     "m"
+    ],
+    "red_bleed": [
+     1.0,
+     "m"
+    ],
+    "red_ignite": [
+     1.0,
+     "m"
+    ],
+    "red_poison": [
+     0.8,
+     "m"
+    ],
+    "fire": [
+     2.39,
+     "s"
+    ],
+    "cold": [
+     2.1,
+     "m"
+    ],
+    "light": [
+     2.3,
+     "m"
+    ],
+    "chaos": [
+     3.0,
+     "m"
+    ],
+    "dex": [
+     1.2,
+     "m"
+    ],
+    "stun": [
+     0.9,
+     "m"
+    ],
+    "attreq": [
+     0.8,
+     "m"
+    ],
+    "str": [
+     1.2,
+     "x"
+    ],
+    "int": [
+     1.09,
+     "s"
+    ],
+    "dual_chaos": [
+     2.3,
+     "x"
+    ],
+    "dual_attr": [
+     1.3,
+     "x"
+    ],
+    "es_recharge": [
+     1.34,
+     "s"
+    ],
+    "armour_ele": [
+     1.7,
+     "j"
+    ],
+    "spiritres": [
+     2.6,
+     "j"
+    ],
+    "mind": [
+     1.8,
+     "j"
+    ],
+    "recoup_mana": [
+     1.3,
+     "j"
+    ],
+    "red_critdmg": [
+     1.3,
+     "j"
+    ],
+    "curse_red": [
+     1.2,
+     "j"
+    ],
+    "recoup_life": [
+     1.1,
+     "j"
+    ],
+    "hyb_mana": [
+     1.3,
+     "j"
+    ],
+    "corrblood": [
+     1.2,
+     "j"
+    ],
+    "?ConquerorsWitheringPresence": [
+     1.42,
+     "s"
+    ],
+    "?ElementalDamageRecoupedAsMana": [
+     1.3,
+     "s"
+    ]
+   },
+   "title": "Body armour",
+   "attr": 1,
+   "es_over": {
+    "flat_def": 1.5,
+    "pct_def": 1.7,
+    "hyb_base": 1.6
+   },
+   "steep": {
+    "below": 480,
+    "power": 1.6
+   },
+   "fixes": [
+    {
+     "need": [
+      [
+       [
+        "spirit"
+       ],
+       1,
+       45
+      ],
+      [
+       [
+        "fire",
+        "cold",
+        "light"
+       ],
+       3,
+       20
+      ]
+     ],
+     "x": 4.0
+    },
+    {
+     "need": [
+      [
+       [
+        "life"
+       ],
+       1,
+       150
+      ],
+      [
+       [
+        "fire",
+        "cold",
+        "light"
+       ],
+       1,
+       30
+      ]
+     ],
+     "under": 65,
+     "x": 2.0
+    },
+    {
+     "need": [
+      [
+       [
+        "life"
+       ],
+       1,
+       150
+      ],
+      [
+       [
+        "fire",
+        "cold",
+        "light"
+       ],
+       2,
+       30
+      ]
+     ],
+     "under": 65,
+     "x": 4.0
+    },
+    {
+     "need": [
+      [
+       [
+        "spirit"
+       ],
+       1,
+       57
+      ],
+      [
+       [
+        "life"
+       ],
+       1,
+       100
+      ],
+      [
+       [
+        "fire",
+        "cold",
+        "light"
+       ],
+       1,
+       30
+      ]
+     ],
+     "x": 2.0
+    },
+    {
+     "need": [
+      [
+       [
+        "spirit"
+       ],
+       1,
+       57
+      ],
+      [
+       [
+        "life"
+       ],
+       1,
+       100
+      ],
+      [
+       [
+        "fire",
+        "cold",
+        "light"
+       ],
+       2,
+       30
+      ]
+     ],
+     "x": 0.5
+    }
+   ],
+   "top": {
+    "attreq": 1.18,
+    "flat_def": 1.64,
+    "int": 1.32,
+    "spirit": 1.54
+   },
+   "def": [
+    1.072,
+    2.724,
+    1.038
+   ]
+  },
+  "shield": {
+   "base": 0.38,
+   "sigma": 1.05,
+   "mods": {
+    "life": [
+     2.3,
+     "x"
+    ],
+    "flat_def": [
+     1.5,
+     "x"
+    ],
+    "pct_def": [
+     1.7,
+     "x"
+    ],
+    "hyb_base": [
+     1.6,
+     "x"
+    ],
+    "hyb_life": [
+     1.4,
+     "x"
+    ],
+    "hyb_stun": [
+     1.1,
+     "x"
+    ],
+    "fire": [
+     2.1,
+     "x"
+    ],
+    "cold": [
+     2.1,
+     "x"
+    ],
+    "light": [
+     2.3,
+     "x"
+    ],
+    "chaos": [
+     3.4,
+     "x"
+    ],
+    "allres": [
+     3.2,
+     "x"
+    ],
+    "str": [
+     1.3,
+     "x"
+    ],
+    "dex": [
+     1.3,
+     "x"
+    ],
+    "int": [
+     1.4,
+     "x"
+    ],
+    "deflect": [
+     1.5,
+     "x"
+    ],
+    "stun": [
+     1.0,
+     "x"
+    ],
+    "thorns": [
+     0.8,
+     "x"
+    ],
+    "attreq": [
+     0.8,
+     "x"
+    ],
+    "liferegen": [
+     1.0,
+     "x"
+    ],
+    "dual_chaos": [
+     2.4,
+     "x"
+    ],
+    "dual_attr": [
+     1.3,
+     "x"
+    ],
+    "es_recharge": [
+     1.2,
+     "x"
+    ],
+    "block": [
+     2.0,
+     "j"
+    ],
+    "maxres1": [
+     2.2,
+     "j"
+    ],
+    "maxres_ele": [
+     5.0,
+     "j"
+    ],
+    "maxres_all": [
+     5.0,
+     "j"
+    ],
+    "maxblock": [
+     2.8,
+     "j"
+    ],
+    "physred": [
+     2.4,
+     "j"
+    ],
+    "armour_ele": [
+     1.6,
+     "j"
+    ],
+    "recoup_life": [
+     1.1,
+     "j"
+    ],
+    "recoup_mana": [
+     1.1,
+     "j"
+    ],
+    "curse_red": [
+     1.2,
+     "j"
+    ]
+   },
+   "title": "Shields",
+   "attr": 1,
+   "fixes": [
+    {
+     "need": [
+      [
+       [
+        "fire",
+        "cold",
+        "light"
+       ],
+       3,
+       25
+      ],
+      [
+       [
+        "life"
+       ],
+       1,
+       110
+      ]
+     ],
+     "x": 1.5
+    }
+   ],
+   "steep": {
+    "below": 40,
+    "power": 2.0
+   },
+   "def": [
+    0,
+    1.0,
+    1.5
+   ]
+  },
+  "focus": {
+   "base": 0.257,
+   "sigma": 0.85,
+   "mods": {
+    "mana": [
+     1.6,
+     "s"
+    ],
+    "hyb_mana": [
+     1.31,
+     "s"
+    ],
+    "flat_def": [
+     1.7,
+     "m"
+    ],
+    "pct_def": [
+     1.15,
+     "s"
+    ],
+    "spell_lv": [
+     3.0,
+     "m"
+    ],
+    "manaregen": [
+     1.33,
+     "s"
+    ],
+    "es_recharge": [
+     1.82,
+     "s"
+    ],
+    "castspeed": [
+     2.1,
+     "m"
+    ],
+    "spellcritm": [
+     1.5,
+     "m"
+    ],
+    "spellcrit": [
+     1.5,
+     "s"
+    ],
+    "fire": [
+     2.36,
+     "s"
+    ],
+    "cold": [
+     4.05,
+     "s"
+    ],
+    "light": [
+     2.27,
+     "s"
+    ],
+    "chaos": [
+     4.2,
+     "m"
+    ],
+    "int": [
+     1.62,
+     "s"
+    ],
+    "attreq": [
+     0.9,
+     "m"
+    ],
+    "spellmore": [
+     1.36,
+     "s"
+    ],
+    "minion_lv": [
+     5.34,
+     "s"
+    ],
+    "curse": [
+     1.4,
+     "j"
+    ],
+    "twoproj": [
+     2.0,
+     "j"
+    ],
+    "meleemore": [
+     2.2,
+     "j"
+    ],
+    "infusion": [
+     1.4,
+     "j"
+    ],
+    "totem": [
+     1.5,
+     "j"
+    ],
+    "manacost": [
+     1.2,
+     "j"
+    ],
+    "dual_chaos": [
+     2.4,
+     "j"
+    ],
+    "dual_attr": [
+     1.3,
+     "j"
+    ]
+   },
+   "title": "Foci",
+   "attr": 0,
+   "steep": {
+    "below": 75,
+    "power": 1.8
+   },
+   "top": {
+    "castspeed": 1.74,
+    "cold": 1.64,
+    "flat_def": 1.78,
+    "hyb_mana": 2.72,
+    "int": 1.95,
+    "light": 2.58,
+    "mana": 1.46,
+    "spellcrit": 1.88
+   },
+   "def": [
+    0.182,
+    0.565,
+    2.504
+   ]
+  },
+  "quiver": {
+   "base": 0.11,
+   "sigma": 0.85,
+   "mods": {
+    "phys": [
+     5.55,
+     "s"
+    ],
+    "fired": [
+     3.24,
+     "s"
+    ],
+    "coldd": [
+     4.4,
+     "m"
+    ],
+    "lightd": [
+     4.63,
+     "s"
+    ],
+    "bowdmg": [
+     6.6,
+     "m"
+    ],
+    "accuracy": [
+     1.4,
+     "m"
+    ],
+    "projspeed": [
+     2.14,
+     "s"
+    ],
+    "lifekill": [
+     1.1,
+     "m"
+    ],
+    "manakill": [
+     1.1,
+     "m"
+    ],
+    "atkcritm": [
+     3.43,
+     "s"
+    ],
+    "attackspeed": [
+     4.01,
+     "s"
+    ],
+    "atkcrit": [
+     2.2,
+     "m"
+    ],
+    "arrow": [
+     2.7,
+     "m"
+    ],
+    "dex": [
+     1.0,
+     "m"
+    ],
+    "proj_lv": [
+     11.07,
+     "s"
+    ],
+    "pierce": [
+     0.7,
+     "m"
+    ],
+    "projdmg": [
+     1.6,
+     "j"
+    ],
+    "speed_to_dmg": [
+     2.0,
+     "j"
+    ],
+    "manacost": [
+     1.2,
+     "j"
+    ]
+   },
+   "title": "Quivers",
+   "attr": 0,
+   "steep": {
+    "below": 300,
+    "power": 1.3,
+    "no": [
+     [
+      [
+       "proj_lv"
+      ],
+      1
+     ]
+    ]
+   },
+   "fixes": [
+    {
+     "need": [
+      [
+       [
+        "bowdmg"
+       ],
+       1,
+       0
+      ],
+      [
+       [
+        "attackspeed"
+       ],
+       1,
+       0
+      ],
+      [
+       [
+        "phys",
+        "fired",
+        "coldd",
+        "lightd"
+       ],
+       1,
+       0
+      ]
+     ],
+     "no": [
+      "proj_lv",
+      "arrow"
+     ],
+     "x": 0.1
+    }
+   ],
+   "top": {
+    "atkcrit": 1.22,
+    "attackspeed": 2.62,
+    "coldd": 1.16,
+    "dex": 0.88,
+    "lightd": 1.53,
+    "manakill": 1.24,
+    "phys": 1.39
+   },
+   "build": 0.568
+  },
+  "caster": {
+   "base": 0.289,
+   "sigma": 0.9,
+   "mods": {
+    "mana": [
+     1.46,
+     "s"
+    ],
+    "gain_ele": [
+     1.7,
+     "s"
+    ],
+    "spell_lv": [
+     3.45,
+     "s"
+    ],
+    "ele_spell_lv": [
+     4.13,
+     "s"
+    ],
+    "chaos_spell_lv": [
+     5.55,
+     "s"
+    ],
+    "lifekill": [
+     1.4,
+     "s"
+    ],
+    "manakill": [
+     1.5,
+     "s"
+    ],
+    "manaregen": [
+     1.54,
+     "s"
+    ],
+    "lr_mana": [
+     1.0,
+     "m"
+    ],
+    "castspeed": [
+     4.89,
+     "s"
+    ],
+    "spellcritm": [
+     2.0,
+     "m"
+    ],
+    "spellcrit": [
+     2.4,
+     "m"
+    ],
+    "twoproj": [
+     1.2,
+     "m"
+    ],
+    "curse": [
+     1.2,
+     "m"
+    ],
+    "flamm": [
+     1.8,
+     "m"
+    ],
+    "freeze": [
+     1.3,
+     "m"
+    ],
+    "shock": [
+     1.3,
+     "m"
+    ],
+    "exposure": [
+     1.17,
+     "s"
+    ],
+    "infusion": [
+     1.7,
+     "m"
+    ],
+    "withered": [
+     1.4,
+     "m"
+    ],
+    "int": [
+     1.0,
+     "m"
+    ],
+    "attreq": [
+     1.0,
+     "m"
+    ],
+    "decay": [
+     1.1,
+     "m"
+    ],
+    "powerc": [
+     1.0,
+     "m"
+    ],
+    "spellmore": [
+     2.6,
+     "j"
+    ],
+    "spellmore_mana": [
+     1.33,
+     "s"
+    ],
+    "gain_chaos": [
+     3.0,
+     "j"
+    ],
+    "gain_phys": [
+     2.2,
+     "j"
+    ],
+    "spirit": [
+     2.5,
+     "j"
+    ],
+    "castfull": [
+     1.8,
+     "j"
+    ],
+    "castper": [
+     2.0,
+     "j"
+    ],
+    "dot": [
+     2.08,
+     "s"
+    ],
+    "eleinc": [
+     2.22,
+     "s"
+    ],
+    "lifemore": [
+     1.8,
+     "j"
+    ],
+    "ailment": [
+     1.5,
+     "j"
+    ],
+    "spellaoe": [
+     1.2,
+     "j"
+    ],
+    "?PhysicalSpellsInflictBleed": [
+     1.2,
+     "s"
+    ]
+   },
+   "title": "Wands and staves",
+   "attr": 0,
+   "steep": {
+    "below": 400,
+    "power": 1.2
+   },
+   "fixes": [
+    {
+     "need": [
+      [
+       [
+        "curse"
+       ],
+       1,
+       13
+      ],
+      [
+       [
+        "exposure"
+       ],
+       1,
+       25
+      ]
+     ],
+     "x": 50.0
+    },
+    {
+     "need": [
+      [
+       [
+        "curse"
+       ],
+       1,
+       19
+      ],
+      [
+       [
+        "exposure"
+       ],
+       1,
+       40
+      ]
+     ],
+     "x": 4.0
+    }
+   ],
+   "top": {
+    "attreq": 1.27,
+    "castspeed": 1.23,
+    "ele_spell_lv": 2.22,
+    "gain_ele": 1.71,
+    "lifekill": 1.5,
+    "mana": 1.32,
+    "manakill": 1.44,
+    "manaregen": 1.78,
+    "spell_lv": 1.61
+   },
+   "build": 0.541
+  },
+  "sceptre": {
+   "base": 0.272,
+   "sigma": 0.85,
+   "mods": {
+    "mana": [
+     1.47,
+     "s"
+    ],
+    "ally_flat": [
+     1.35,
+     "s"
+    ],
+    "minion_lv": [
+     36.65,
+     "s"
+    ],
+    "spiritpct": [
+     4.99,
+     "s"
+    ],
+    "spirit_mana": [
+     2.2,
+     "m"
+    ],
+    "ally_regen": [
+     1.48,
+     "s"
+    ],
+    "manaregen": [
+     1.31,
+     "s"
+    ],
+    "lr_mana": [
+     1.0,
+     "m"
+    ],
+    "ally_critm": [
+     1.86,
+     "s"
+    ],
+    "ally_as": [
+     2.11,
+     "s"
+    ],
+    "ally_cs": [
+     1.55,
+     "s"
+    ],
+    "ally_crit": [
+     2.0,
+     "m"
+    ],
+    "minion_life": [
+     2.45,
+     "s"
+    ],
+    "presence": [
+     2.1,
+     "m"
+    ],
+    "ally_res": [
+     1.7,
+     "m"
+    ],
+    "int": [
+     1.5,
+     "s"
+    ],
+    "str": [
+     1.4,
+     "m"
+    ],
+    "attreq": [
+     1.29,
+     "s"
+    ],
+    "ally_dmg": [
+     2.86,
+     "s"
+    ]
+   },
+   "title": "Sceptres",
+   "attr": 0,
+   "steep": {
+    "below": 50,
+    "power": 2.0
+   },
+   "fixes": [
+    {
+     "need": [
+      [
+       [
+        "spiritpct"
+       ],
+       1,
+       45
+      ],
+      [
+       [
+        "minion_lv"
+       ],
+       1,
+       2
+      ]
+     ],
+     "x": 3.0
+    },
+    {
+     "need": [
+      [
+       [
+        "ally_as"
+       ],
+       1,
+       14
+      ],
+      [
+       [
+        "ally_dmg"
+       ],
+       1,
+       60
+      ],
+      [
+       [
+        "spiritpct"
+       ],
+       1,
+       35
+      ]
+     ],
+     "x": 2.0
+    }
+   ],
+   "top": {
+    "ally_as": 1.42,
+    "ally_cs": 1.71,
+    "attreq": 1.38,
+    "int": 1.13,
+    "manaregen": 1.31,
+    "minion_life": 1.9,
+    "minion_lv": 2.21,
+    "presence": 1.6
+   },
+   "build": 0.173,
+   "early": 0.341
+  },
+  "crossbow": {
+   "base": 0.45,
+   "sigma": 1.0,
+   "mods": {
+    "w_fire": [
+     10.0,
+     "m"
+    ],
+    "w_light": [
+     5.8,
+     "m"
+    ],
+    "w_cold": [
+     3.4,
+     "m"
+    ],
+    "w_physp": [
+     2.5,
+     "m"
+    ],
+    "w_phys": [
+     1.3,
+     "m"
+    ],
+    "eleatk": [
+     1.7,
+     "m"
+    ],
+    "accuracy": [
+     1.0,
+     "m"
+    ],
+    "proj_lv": [
+     10.46,
+     "s"
+    ],
+    "ailment": [
+     1.33,
+     "s"
+    ],
+    "bolts": [
+     1.7,
+     "m"
+    ],
+    "w_as": [
+     1.29,
+     "s"
+    ],
+    "w_critm": [
+     1.16,
+     "s"
+    ],
+    "str": [
+     1.06,
+     "m"
+    ],
+    "dex": [
+     1.25,
+     "s"
+    ],
+    "lifekill": [
+     1.68,
+     "s"
+    ],
+    "manakill": [
+     1.09,
+     "m"
+    ],
+    "lifehit": [
+     1.1,
+     "m"
+    ],
+    "lifeleech": [
+     0.76,
+     "s"
+    ],
+    "manaleech": [
+     1.09,
+     "m"
+    ],
+    "lr_acc": [
+     1.3,
+     "m"
+    ],
+    "attreq": [
+     1.39,
+     "s"
+    ],
+    "movepen": [
+     0.9,
+     "m"
+    ],
+    "cdruse": [
+     1.0,
+     "m"
+    ],
+    "w_hyb": [
+     1.3,
+     "x"
+    ],
+    "w_crit": [
+     1.87,
+     "s"
+    ],
+    "nadecd": [
+     1.4,
+     "j"
+    ],
+    "reload": [
+     1.3,
+     "j"
+    ],
+    "pen": [
+     1.6,
+     "j"
+    ],
+    "?GrenadeAdditionalTriggerChance": [
+     1.82,
+     "s"
+    ]
+   },
+   "title": "Crossbows",
+   "attr": 0,
+   "dps": 1,
+   "lv_needs": 0.4,
+   "steep": {
+    "below": 380,
+    "power": 1.9,
+    "from": 65
+   },
+   "dps_floor": [
+    [
+     540,
+     2
+    ],
+    [
+     560,
+     2
+    ],
+    [
+     620,
+     33
+    ],
+    [
+     700,
+     80
+    ]
+   ],
+   "low_floor": [
+    [
+     300,
+     2
+    ],
+    [
+     360,
+     50
+    ]
+   ],
+   "top": {
+    "dex": 1.5,
+    "proj_lv": 1.84,
+    "melee_lv": 1.84,
+    "trap_lv": 1.84,
+    "manaleech": 1.51,
+    "w_as": 1.58
+   },
+   "curve": {
+    "junk": 0.3,
+    "b0": 0.406,
+    "r": 8.756,
+    "r5": -0.467,
+    "r8": 2.745,
+    "e": -0.971
+   }
+  },
+  "bow": {
+   "base": 0.4,
+   "sigma": 1.0,
+   "mods": {
+    "w_phys": [
+     1.3,
+     "m"
+    ],
+    "w_physp": [
+     3.1,
+     "m"
+    ],
+    "w_fire": [
+     3.6,
+     "m"
+    ],
+    "w_cold": [
+     2.6,
+     "m"
+    ],
+    "w_light": [
+     3.7,
+     "m"
+    ],
+    "eleatk": [
+     1.6,
+     "m"
+    ],
+    "accuracy": [
+     1.0,
+     "m"
+    ],
+    "lifekill": [
+     1.68,
+     "s"
+    ],
+    "manakill": [
+     1.09,
+     "m"
+    ],
+    "w_critm": [
+     1.16,
+     "s"
+    ],
+    "w_as": [
+     1.29,
+     "s"
+    ],
+    "lifehit": [
+     1.1,
+     "m"
+    ],
+    "lifeleech": [
+     0.76,
+     "s"
+    ],
+    "manaleech": [
+     1.09,
+     "m"
+    ],
+    "lr_acc": [
+     1.0,
+     "m"
+    ],
+    "arrow": [
+     2.7,
+     "m"
+    ],
+    "movepen": [
+     1.7,
+     "m"
+    ],
+    "ailment": [
+     1.33,
+     "s"
+    ],
+    "dex": [
+     1.25,
+     "s"
+    ],
+    "proj_lv": [
+     10.46,
+     "s"
+    ],
+    "attreq": [
+     1.39,
+     "s"
+    ],
+    "frenzyc": [
+     1.4,
+     "m"
+    ],
+    "w_hyb": [
+     1.3,
+     "x"
+    ],
+    "w_crit": [
+     1.87,
+     "s"
+    ],
+    "pen": [
+     1.6,
+     "j"
+    ],
+    "quivereff": [
+     2.0,
+     "j"
+    ],
+    "?GrenadeAdditionalTriggerChance": [
+     1.82,
+     "s"
+    ]
+   },
+   "title": "Bows",
+   "attr": 0,
+   "dps": 1,
+   "steep": {
+    "below": 300,
+    "power": 2.0,
+    "no": [
+     [
+      [
+       "proj_lv"
+      ],
+      2
+     ]
+    ],
+    "from": 65
+   },
+   "dps_floor": [
+    [
+     420,
+     40
+    ],
+    [
+     460,
+     44
+    ]
+   ],
+   "top": {
+    "dex": 1.5,
+    "proj_lv": 1.84,
+    "melee_lv": 1.84,
+    "trap_lv": 1.84,
+    "manaleech": 1.51,
+    "w_as": 1.58
+   },
+   "curve": {
+    "junk": 0.3,
+    "b0": 0.406,
+    "r": 8.756,
+    "r5": -0.467,
+    "r8": 2.745,
+    "e": -0.971
+   }
+  },
+  "weapon": {
+   "base": 0.35,
+   "sigma": 1.0,
+   "mods": {
+    "w_phys": [
+     1.2,
+     "m"
+    ],
+    "w_physp": [
+     2.2,
+     "m"
+    ],
+    "w_hyb": [
+     1.2,
+     "m"
+    ],
+    "w_fire": [
+     6.5,
+     "m"
+    ],
+    "w_cold": [
+     3.9,
+     "m"
+    ],
+    "w_light": [
+     6.0,
+     "m"
+    ],
+    "eleatk": [
+     1.5,
+     "m"
+    ],
+    "accuracy": [
+     0.91,
+     "m"
+    ],
+    "lifekill": [
+     1.1,
+     "m"
+    ],
+    "manakill": [
+     1.24,
+     "s"
+    ],
+    "w_critm": [
+     1.26,
+     "s"
+    ],
+    "w_as": [
+     1.6,
+     "s"
+    ],
+    "w_crit": [
+     1.78,
+     "s"
+    ],
+    "lifehit": [
+     0.99,
+     "m"
+    ],
+    "lifeleech": [
+     1.56,
+     "s"
+    ],
+    "manaleech": [
+     1.65,
+     "s"
+    ],
+    "lr_acc": [
+     0.98,
+     "m"
+    ],
+    "melee_lv": [
+     11.27,
+     "s"
+    ],
+    "ailment": [
+     1.1,
+     "m"
+    ],
+    "dex": [
+     1.23,
+     "s"
+    ],
+    "str": [
+     1.11,
+     "s"
+    ],
+    "stunb": [
+     1.47,
+     "s"
+    ],
+    "attreq": [
+     1.29,
+     "s"
+    ],
+    "glory": [
+     1.1,
+     "m"
+    ],
+    "frenzyc": [
+     1.3,
+     "m"
+    ],
+    "armbreak": [
+     0.9,
+     "m"
+    ],
+    "rage": [
+     1.27,
+     "s"
+    ],
+    "pen": [
+     1.61,
+     "s"
+    ],
+    "trap_lv": [
+     11.27,
+     "s"
+    ],
+    "int": [
+     0.89,
+     "s"
+    ],
+    "?AdditionalFissureChance": [
+     1.41,
+     "s"
+    ],
+    "?AdditionalShadeLimit": [
+     1.02,
+     "s"
+    ],
+    "?DaggerChanceToDoubleProjectiles": [
+     1.1,
+     "s"
+    ],
+    "?TrapCooldownRecoveryWeapon": [
+     1.07,
+     "s"
+    ],
+    "?VampiricSandDisks": [
+     1.54,
+     "s"
+    ]
+   },
+   "title": "Two-handed melee",
+   "attr": 0,
+   "dps": 1,
+   "classes": {
+    "Quarterstaff": {
+     "steep": {
+      "below": 300,
+      "power": 1.5,
+      "no": [
+       [
+        [
+         "melee_lv"
+        ],
+        2
+       ]
+      ],
+      "from": 65
+     },
+     "dps_floor": [
+      [
+       570,
+       4
+      ],
+      [
+       632,
+       10
+      ],
+      [
+       720,
+       200
+      ],
+      [
+       850,
+       200
+      ]
+     ]
+    },
+    "Trap": {
+     "steep": {
+      "below": 60,
+      "power": 2.0,
+      "from": 65
+     }
+    },
+    "Two Hand Sword": {
+     "steep": {
+      "below": 300,
+      "power": 1.75,
+      "no": [
+       [
+        [
+         "melee_lv"
+        ],
+        2
+       ]
+      ],
+      "from": 65
+     },
+     "dps_floor": [
+      [
+       610,
+       30
+      ],
+      [
+       680,
+       40
+      ]
+     ]
+    },
+    "Talisman": {
+     "steep": {
+      "below": 150,
+      "power": 2.0,
+      "no": [
+       [
+        [
+         "melee_lv"
+        ],
+        2
+       ]
+      ],
+      "from": 65
+     },
+     "dps_floor": [
+      [
+       540,
+       1
+      ],
+      [
+       573,
+       5
+      ],
+      [
+       622,
+       33
+      ]
+     ]
+    },
+    "Two Hand Axe": {
+     "steep": {
+      "below": 150,
+      "power": 1.5,
+      "no": [
+       [
+        [
+         "melee_lv"
+        ],
+        2
+       ]
+      ],
+      "from": 65
+     },
+     "dps_floor": [
+      [
+       478,
+       4
+      ],
+      [
+       551,
+       33
+      ]
+     ]
+    },
+    "Two Hand Mace": {
+     "steep": {
+      "below": 300,
+      "power": 2.0,
+      "no": [
+       [
+        [
+         "melee_lv"
+        ],
+        2
+       ]
+      ],
+      "from": 65
+     },
+     "dps_floor": [
+      [
+       520,
+       1
+      ],
+      [
+       590,
+       8
+      ],
+      [
+       660,
+       70
+      ],
+      [
+       760,
+       100
+      ]
+     ]
+    }
+   },
+   "steep": {
+    "below": 10,
+    "power": 1.3,
+    "no": [
+     [
+      [
+       "melee_lv"
+      ],
+      2
+     ]
+    ],
+    "from": 65
+   },
+   "top": {
+    "attreq": 1.38,
+    "dex": 1.36,
+    "lifehit": 1.35,
+    "lifekill": 1.41,
+    "lifeleech": 1.48,
+    "proj_lv": 1.29,
+    "melee_lv": 1.29,
+    "trap_lv": 1.29,
+    "manakill": 1.59,
+    "manaleech": 1.38,
+    "str": 1.64,
+    "stunb": 1.32,
+    "w_critm": 1.43
+   },
+   "curve": {
+    "junk": 0.3,
+    "b0": 0.864,
+    "r": 6.5,
+    "r5": -0.8,
+    "r8": 3.5,
+    "e": -0.273
+   }
+  },
+  "onehand": {
+   "base": 0.35,
+   "sigma": 1.0,
+   "mods": {
+    "w_phys": [
+     0.95,
+     "m"
+    ],
+    "w_physp": [
+     1.4,
+     "m"
+    ],
+    "w_hyb": [
+     0.95,
+     "m"
+    ],
+    "w_fire": [
+     4.3,
+     "m"
+    ],
+    "w_cold": [
+     3.6,
+     "m"
+    ],
+    "w_light": [
+     4.7,
+     "m"
+    ],
+    "eleatk": [
+     1.8,
+     "m"
+    ],
+    "accuracy": [
+     0.91,
+     "m"
+    ],
+    "lifekill": [
+     1.1,
+     "m"
+    ],
+    "manakill": [
+     1.24,
+     "s"
+    ],
+    "w_critm": [
+     1.26,
+     "s"
+    ],
+    "w_as": [
+     1.6,
+     "s"
+    ],
+    "w_crit": [
+     1.78,
+     "s"
+    ],
+    "lifehit": [
+     0.99,
+     "m"
+    ],
+    "lifeleech": [
+     1.56,
+     "s"
+    ],
+    "manaleech": [
+     1.65,
+     "s"
+    ],
+    "lr_acc": [
+     0.98,
+     "m"
+    ],
+    "melee_lv": [
+     11.27,
+     "s"
+    ],
+    "ailment": [
+     1.6,
+     "m"
+    ],
+    "dex": [
+     1.23,
+     "s"
+    ],
+    "str": [
+     1.11,
+     "s"
+    ],
+    "stunb": [
+     1.47,
+     "s"
+    ],
+    "attreq": [
+     1.29,
+     "s"
+    ],
+    "glory": [
+     0.8,
+     "m"
+    ],
+    "frenzyc": [
+     1.1,
+     "m"
+    ],
+    "armbreak": [
+     1.5,
+     "m"
+    ],
+    "rage": [
+     1.27,
+     "s"
+    ],
+    "proj_lv": [
+     11.27,
+     "s"
+    ],
+    "int": [
+     0.89,
+     "s"
+    ],
+    "pen": [
+     1.61,
+     "s"
+    ],
+    "trap_lv": [
+     11.27,
+     "s"
+    ],
+    "?AdditionalFissureChance": [
+     1.41,
+     "s"
+    ],
+    "?AdditionalShadeLimit": [
+     1.02,
+     "s"
+    ],
+    "?DaggerChanceToDoubleProjectiles": [
+     1.1,
+     "s"
+    ],
+    "?TrapCooldownRecoveryWeapon": [
+     1.07,
+     "s"
+    ],
+    "?VampiricSandDisks": [
+     1.54,
+     "s"
+    ]
+   },
+   "title": "One-handed melee",
+   "attr": 0,
+   "dps": 1,
+   "classes": {
+    "Dagger": {
+     "steep": {
+      "below": 300,
+      "power": 2.5,
+      "elemental": 1,
+      "no": [
+       [
+        [
+         "melee_lv"
+        ],
+        2
+       ]
+      ],
+      "from": 65
+     },
+     "dps_floor": [
+      [
+       400,
+       5
+      ],
+      [
+       450,
+       11
+      ],
+      [
+       500,
+       17
+      ]
+     ],
+     "steep_physical": {
+      "below": 80,
+      "power": 2.5,
+      "no": [
+       [
+        [
+         "melee_lv"
+        ],
+        2
+       ]
+      ],
+      "from": 65
+     },
+     "physical_floor": [
+      [
+       220,
+       1
+      ],
+      [
+       250,
+       8
+      ],
+      [
+       300,
+       80
+      ],
+      [
+       350,
+       200
+      ]
+     ],
+     "low_floor": [
+      [
+       200,
+       2
+      ],
+      [
+       225,
+       30
+      ]
+     ]
+    },
+    "One Hand Sword": {
+     "steep": {
+      "below": 300,
+      "power": 2.0,
+      "no": [
+       [
+        [
+         "melee_lv"
+        ],
+        2
+       ]
+      ],
+      "from": 65
+     },
+     "dps_floor": [
+      [
+       390,
+       1
+      ],
+      [
+       440,
+       10
+      ],
+      [
+       490,
+       70
+      ],
+      [
+       530,
+       77
+      ]
+     ]
+    },
+    "Claw": {
+     "steep": {
+      "below": 150,
+      "power": 2.0,
+      "no": [
+       [
+        [
+         "melee_lv"
+        ],
+        2
+       ]
+      ],
+      "from": 65
+     },
+     "dps_floor": [
+      [
+       390,
+       4
+      ],
+      [
+       450,
+       33
+      ]
+     ]
+    },
+    "Flail": {
+     "steep": {
+      "below": 150,
+      "power": 2.0,
+      "no": [
+       [
+        [
+         "melee_lv"
+        ],
+        2
+       ]
+      ],
+      "from": 65
+     },
+     "dps_floor": [
+      [
+       351,
+       4
+      ],
+      [
+       405,
+       33
+      ]
+     ]
+    },
+    "One Hand Axe": {
+     "steep": {
+      "below": 150,
+      "power": 2.0,
+      "no": [
+       [
+        [
+         "melee_lv"
+        ],
+        2
+       ]
+      ],
+      "from": 65
+     },
+     "dps_floor": [
+      [
+       387,
+       4
+      ],
+      [
+       446,
+       33
+      ]
+     ]
+    },
+    "One Hand Mace": {
+     "steep": {
+      "below": 150,
+      "power": 2.0,
+      "no": [
+       [
+        [
+         "melee_lv"
+        ],
+        2
+       ]
+      ],
+      "from": 65
+     },
+     "dps_floor": [
+      [
+       455,
+       4
+      ],
+      [
+       525,
+       33
+      ]
+     ]
+    },
+    "Spear": {
+     "steep": {
+      "below": 300,
+      "power": 3.0,
+      "no": [
+       [
+        [
+         "melee_lv"
+        ],
+        2
+       ]
+      ],
+      "from": 65
+     },
+     "dps_floor": [
+      [
+       450,
+       3
+      ],
+      [
+       500,
+       10
+      ],
+      [
+       560,
+       14
+      ]
+     ]
+    }
+   },
+   "steep": {
+    "below": 20,
+    "power": 2.0,
+    "no": [
+     [
+      [
+       "melee_lv"
+      ],
+      2
+     ]
+    ],
+    "from": 65
+   },
+   "top": {
+    "attreq": 1.38,
+    "dex": 1.36,
+    "lifehit": 1.35,
+    "lifekill": 1.41,
+    "lifeleech": 1.48,
+    "proj_lv": 1.29,
+    "melee_lv": 1.29,
+    "trap_lv": 1.29,
+    "manakill": 1.59,
+    "manaleech": 1.38,
+    "str": 1.64,
+    "stunb": 1.32,
+    "w_critm": 1.43
+   },
+   "curve": {
+    "junk": 0.3,
+    "b0": 0.864,
+    "r": 6.5,
+    "r5": -0.8,
+    "r8": 3.5,
+    "e": -0.273
+   }
+  }
+ },
+ "fam": {
+  "life": "IncreasedLife",
+  "mana": "IncreasedMana",
+  "lifepct": "MaximumLifeIncreasePercent",
+  "manapct": "MaximumManaIncreasePercent",
+  "flat_def": "LocalEnergyShield LocalEvasionRating LocalPhysicalDamageReductionRating LocalBaseArmourAndEnergyShield LocalBaseArmourAndEvasionRating LocalBaseEvasionRatingAndEnergyShield",
+  "pct_def": "LocalEnergyShieldPercent LocalEvasionRatingIncreasePercent LocalPhysicalDamageReductionRatingPercent LocalArmourAndEnergyShield LocalArmourAndEvasion LocalEvasionAndEnergyShield LocalArmourAndEvasionAndEnergyShield",
+  "hyb_base": "re:LocalIncreased.*AndBase",
+  "hyb_life": "re:LocalIncreased.*AndLife",
+  "hyb_mana": "re:LocalIncreased(Armour|Evasion|EnergyShield).*AndMana(NoLife)?",
+  "hyb_stun": "re:Local.*AndStunThreshold",
+  "spirit": "BaseSpirit",
+  "ms": "MovementVelocity MovementVelocitySlowPotencyHybrid",
+  "fire": "FireResistance",
+  "cold": "ColdResistance",
+  "light": "LightningResistance",
+  "chaos": "ChaosResistance",
+  "allres": "AllResistances",
+  "dual_chaos": "FireAndChaosDamageResistance ColdAndChaosDamageResistance LightningAndChaosDamageResistance",
+  "dual_attr": "StrengthAndDexterity StrengthAndIntelligence DexterityAndIntelligence",
+  "str": "Strength",
+  "dex": "Dexterity",
+  "int": "Intelligence",
+  "allattr": "AllAttributes",
+  "rarity_p": "ItemFoundRarityIncreasePrefix",
+  "rarity_s": "ItemFoundRarityIncrease",
+  "phys": "PhysicalDamage",
+  "fired": "FireDamage",
+  "coldd": "ColdDamage",
+  "lightd": "LightningDamage",
+  "firep": "FireDamagePercentage",
+  "coldp": "ColdDamagePercentage",
+  "lightp": "LightningDamagePercentage",
+  "chaosp": "IncreasedChaosDamage",
+  "accuracy": "IncreasedAccuracy LocalAccuracyRating",
+  "lifekill": "LifeGainedFromEnemyDeath",
+  "manakill": "ManaGainedFromEnemyDeath",
+  "liferegen": "LifeRegeneration",
+  "manaregen": "ManaRegeneration",
+  "lr_mana": "LightRadiusAndManaRegeneration",
+  "lr_acc": "LightRadiusAndAccuracy LocalLightRadiusAndAccuracy",
+  "lifeleech": "LifeLeechPermyriad LifeLeechLocalPermyriad",
+  "manaleech": "ManaLeechPermyriad ManaLeechLocalPermyriad",
+  "castspeed": "IncreasedCastSpeed",
+  "evasion_g": "EvasionRating",
+  "armour_g": "PhysicalDamageReductionRating",
+  "es_g": "EnergyShield",
+  "armourp_g": "GlobalPhysicalDamageReductionRatingPercent",
+  "evasionp_g": "GlobalEvasionRatingPercent",
+  "esp_g": "GlobalEnergyShieldPercent",
+  "spelldmg": "SpellDamage",
+  "spell_lv": "GlobalIncreaseSpellSkillGemLevel GlobalIncreaseSpellSkillGemLevelWeapon",
+  "melee_lv": "GlobalIncreaseMeleeSkillGemLevel GlobalIncreaseMeleeSkillGemLevelWeapon",
+  "proj_lv": "GlobalIncreaseProjectileSkillGemLevel GlobalIncreaseProjectileSkillGemLevelWeapon",
+  "minion_lv": "GlobalIncreaseMinionSpellSkillGemLevel GlobalIncreaseMinionSpellSkillGemLevelWeapon",
+  "trap_lv": "GlobalIncreaseTrapSkillGemLevel GlobalIncreaseTrapSkillGemLevelWeapon",
+  "all_lv": "GlobalSkillGemLevel",
+  "all_q": "GlobalSkillGemQuality",
+  "ele_spell_lv": "re:GlobalIncrease(Fire|Cold|Lightning|Physical)SpellSkillGemLevel(Weapon)?",
+  "chaos_spell_lv": "re:GlobalIncreaseChaosSpellSkillGemLevel(Weapon)?",
+  "bolts": "re:AdditionalAmmo.*",
+  "movepen": "MovementVelocityPenaltyWhilePerformingAction",
+  "cdruse": "GrenadeCooldownUse",
+  "nadecd": "GrenadeSkillCooldownSpeed",
+  "quivereff": "QuiverModifierEffect",
+  "glory": "GloryOnKill",
+  "armbreak": "ArmourBreak",
+  "flamm": "IgniteChanceIncrease",
+  "freeze": "FreezeDamageIncrease",
+  "shock": "ShockChanceIncrease",
+  "decay": "IncreasedDecay",
+  "powerc": "AdditionalPowerChargeChance",
+  "crit": "CriticalStrikeChance",
+  "critm": "CriticalStrikeMultiplier",
+  "recoup_life": "DamageTakenGainedAsLife",
+  "recoup_mana": "PercentDamageGoesToMana",
+  "alldef": "AllDefences",
+  "aura": "AuraMagnitude",
+  "herald": "HeraldReservationEfficiency",
+  "cdr": "GlobalCooldownRecovery",
+  "skillspeed": "IncreasedSkillSpeed",
+  "reserv": "ReservationEfficiency",
+  "spiritres": "SpiritReservationEfficiency",
+  "curse": "CurseEffectiveness",
+  "arcane": "ArcaneSurgeEffect",
+  "minion_dmg": "MinionDamage",
+  "minion_hit": "IncreasedMinionDamageIfYouHitEnemy",
+  "minion_res": "MinionElementalResistance",
+  "minion_life": "MinionLife",
+  "minion_as": "MinionAttackSpeedAndCastSpeed",
+  "minion_crit": "MinionCriticalStrikeChanceIncrease",
+  "minion_critm": "MinionCriticalStrikeMultiplier",
+  "minion_revive": "MinionReviveSpeed",
+  "storm_exposure": "EnemyElementalResistanceInStorms",
+  "spellcrit": "SpellCriticalStrikeChance",
+  "spellcritm": "SpellCriticalStrikeMultiplier",
+  "spellaoe": "SpellAreaOfEffectPercent",
+  "manacost": "SpellManaCostEfficiency ManaCostEfficiency",
+  "lifecost": "LifeCostEfficiency",
+  "flask_life": "BeltFlaskLifeRecoveryRate",
+  "flask_mana": "BeltFlaskManaRecoveryRate",
+  "thorns": "ThornsPhysicalDamage",
+  "charm_dur": "BeltIncreasedCharmDuration",
+  "flask_gen": "AllFlaskChargeGeneration",
+  "charm_gain": "BeltIncreasedCharmChargesGained",
+  "charm_used": "BeltReducedCharmChargesUsed",
+  "flask_gain": "BeltIncreasedFlaskChargesGained",
+  "flask_used": "BeltReducedFlaskChargesUsed",
+  "stun": "StunThreshold",
+  "mind": "DamageRemovedFromManaBeforeLife",
+  "charm_slot": "GlobalAdditionalCharm",
+  "ringbonus": "IncreasedLeftRingBonuses IncreasedRightRingBonuses",
+  "spellcdr": "SpellCooldownRecovery",
+  "es_recharge": "EnergyShieldRegeneration",
+  "red_chill": "ReducedChillDuration",
+  "red_freeze": "ReducedFreezeDuration",
+  "red_shock": "ReducedShockDuration",
+  "red_bleed": "ReducedBleedDuration",
+  "red_ignite": "ReducedBurnDuration ReducedIgniteDurationOnSelf",
+  "red_poison": "ReducedPoisonDuration",
+  "attreq": "LocalAttributeRequirements",
+  "deflect": "EvasionAppliesToDeflection",
+  "dodge": "DodgeRollDistance",
+  "slowpot": "SlowPotency",
+  "attackspeed": "IncreasedAttackSpeed",
+  "lifehit": "LifeGainPerTarget LifeGainPerTargetLocal",
+  "ailment": "AilmentEffect DamagingAilmentEffect",
+  "cast_full": "CastSpeedOnFullLife",
+  "frenzyspeed": "SkillSpeedIfConsumedFrenzyChargeRecently",
+  "presence": "PresenceRadius",
+  "armour_ele": "ArmourAppliesToElementalDamage",
+  "red_critdmg": "ChanceToTakeCriticalStrikeUpdated ReducedExtraDamageFromCrits",
+  "curse_red": "ReducedCurseEffect",
+  "corrblood": "CorruptedBloodImmunity",
+  "block": "LocalIncreasedBlockPercentage",
+  "maxres1": "MaximumFireResist MaximumColdResist MaximumLightningResistance MaximumChaosResistance",
+  "maxres_ele": "MaximumElementalResistance",
+  "maxres_all": "MaximumResistances",
+  "maxblock": "MaximumBlockChance",
+  "physred": "ReducedPhysicalDamageTaken",
+  "spellmore": "WandMoreSpellDamage StaffMoreSpellDamage FocusMoreSpellDamage",
+  "spellmore_mana": "WandMoreSpellDamageManaHybrid StaffMoreSpellDamageManaHybrid",
+  "twoproj": "SpellChanceToFireTwoAdditionalProjectiles",
+  "meleemore": "AbyssMoreSpellDamageIfWieldingMeleeWeapon",
+  "infusion": "MaximumElementalInfusion ChanceToGainAdditionalInfusion",
+  "totem": "AdditionalSpellTotem",
+  "gain_ele": "DamageGainedAsFire DamageGainedAsCold DamageGainedAsLightning",
+  "gain_chaos": "DamageGainedAsChaos",
+  "gain_phys": "DamageasExtraPhysical",
+  "exposure": "ElementalExposureEffect",
+  "castfull": "CastSpeedOnFullMana CastSpeedOnLowLife",
+  "castper": "CastSpeedPerDifferentSpellCastRecently",
+  "dot": "DamageOverTime",
+  "eleinc": "CasterElementalDamagePercent",
+  "lifemore": "AbyssStaffMoreSpellDamageForSpellsCostingLife AbyssMinionAndMoreSpellDamageHybridWand",
+  "withered": "WitheredEffect",
+  "arrow": "re:AdditionalArrowChance.*",
+  "atkcrit": "AttackCriticalStrikeChance",
+  "atkcritm": "AttackCriticalStrikeMultiplier",
+  "bowdmg": "DamageWithBowSkills",
+  "projspeed": "ProjectileSpeed",
+  "pierce": "ChanceToPierce",
+  "projdmg": "ProjectileDamageCloseRange ProjectileDamageFar",
+  "speed_to_dmg": "IncreasesToProjectileDamageApplyToBowDamage",
+  "spiritpct": "LocalIncreasedSpiritPercent",
+  "spirit_mana": "LocalIncreasedSpiritAndMana",
+  "ally_dmg": "AlliesInPresenceAllDamage",
+  "ally_flat": "re:AlliesInPresenceAdded.*",
+  "ally_as": "AlliesInPresenceIncreasedAttackSpeed",
+  "ally_cs": "AlliesInPresenceIncreasedCastSpeed",
+  "ally_crit": "AlliesInPresenceCriticalStrikeChance",
+  "ally_critm": "AlliesInPresenceCriticalStrikeMultiplier",
+  "ally_res": "AlliesInPresenceAllResistances",
+  "ally_regen": "AlliesInPresenceLifeRegeneration",
+  "w_crit": "LocalCriticalStrikeChance",
+  "w_critm": "LocalCriticalStrikeMultiplier",
+  "eleatk": "IncreasedWeaponElementalDamagePercent",
+  "pen": "LocalFirePenetration LocalColdPenetration LocalLightningPenetration",
+  "frenzyc": "AdditionalFrenzyChargeChance",
+  "rage": "MaximumRage",
+  "stunb": "LocalStunDamageIncrease",
+  "reload": "LocalReloadSpeed",
+  "w_phys": "LocalPhysicalDamage",
+  "w_physp": "LocalPhysicalDamagePercent",
+  "w_hyb": "LocalIncreasedPhysicalDamagePercentAndAccuracyRating",
+  "w_fire": "LocalFireDamage",
+  "w_cold": "LocalColdDamage",
+  "w_light": "LocalLightningDamage",
+  "w_as": "LocalIncreasedAttackSpeed"
+ },
+ "builds": {
+  "minion": {
+   "minion_lv": 1,
+   "minion_dmg": 1,
+   "minion_hit": 1,
+   "minion_as": 1,
+   "minion_crit": 1,
+   "minion_critm": 1,
+   "minion_life": 0.8,
+   "minion_res": 0.6,
+   "minion_revive": 0.6,
+   "spirit": 0.7,
+   "spiritpct": 1,
+   "spirit_mana": 0.8,
+   "reserv": 0.6,
+   "spiritres": 0.6
+  },
+  "allies": {
+   "ally_dmg": 1,
+   "ally_flat": 1,
+   "ally_as": 1,
+   "ally_crit": 1,
+   "ally_critm": 1,
+   "ally_cs": 0.8,
+   "presence": 0.8,
+   "spiritpct": 0.8,
+   "spirit_mana": 0.6,
+   "ally_res": 0.4,
+   "minion_lv": 0.5,
+   "minion_life": 0.5
+  },
+  "melee": {
+   "melee_lv": 1,
+   "phys": 1,
+   "attackspeed": 1,
+   "fired": 0.8,
+   "coldd": 0.8,
+   "lightd": 0.8,
+   "crit": 0.8,
+   "critm": 0.8,
+   "accuracy": 0.6,
+   "lifeleech": 0.6,
+   "manaleech": 0.4,
+   "str": 0.4,
+   "dex": 0.4
+  },
+  "projectile": {
+   "proj_lv": 1,
+   "bowdmg": 1,
+   "arrow": 1,
+   "attackspeed": 1,
+   "atkcrit": 1,
+   "atkcritm": 1,
+   "phys": 1,
+   "fired": 0.8,
+   "coldd": 0.8,
+   "lightd": 0.8,
+   "crit": 0.8,
+   "critm": 0.8,
+   "projdmg": 0.8,
+   "speed_to_dmg": 0.8,
+   "accuracy": 0.6,
+   "projspeed": 0.5,
+   "manaleech": 0.4,
+   "dex": 0.4
+  },
+  "elements": {
+   "spell_lv": 1,
+   "ele_spell_lv": 1,
+   "spelldmg": 1,
+   "castspeed": 1,
+   "spellcrit": 1,
+   "spellcritm": 1,
+   "gain_ele": 1,
+   "spellmore": 1,
+   "spellmore_mana": 0.9,
+   "firep": 0.9,
+   "coldp": 0.9,
+   "lightp": 0.9,
+   "crit": 0.7,
+   "critm": 0.7,
+   "infusion": 0.7,
+   "exposure": 0.7,
+   "curse": 0.6,
+   "arcane": 0.6,
+   "twoproj": 0.6,
+   "flamm": 0.5,
+   "freeze": 0.5,
+   "shock": 0.5,
+   "manacost": 0.5,
+   "manaregen": 0.5,
+   "int": 0.4,
+   "mana": 0.3
+  },
+  "chaos": {
+   "spell_lv": 0.9,
+   "chaos_spell_lv": 1,
+   "chaosp": 1,
+   "castspeed": 1,
+   "spellmore": 1,
+   "spelldmg": 0.9,
+   "withered": 0.9,
+   "dot": 0.9,
+   "gain_chaos": 0.9,
+   "curse": 0.8,
+   "decay": 0.6,
+   "manaregen": 0.4,
+   "int": 0.4
+  },
+  "shield": {
+   "es_g": 1,
+   "esp_g": 1,
+   "es_recharge": 0.9,
+   "chaos": 0.6,
+   "int": 0.5,
+   "recoup_mana": 0.4
+  }
+ },
+ "common": [
+  "life",
+  "mana",
+  "fire",
+  "cold",
+  "light",
+  "str",
+  "dex",
+  "int",
+  "accuracy",
+  "attreq",
+  "lr_acc"
+ ],
+ "names": {
+  "life": "Life",
+  "mana": "Mana",
+  "flat_def": "Flat defence",
+  "pct_def": "% defence",
+  "hyb_base": "Defence hybrid",
+  "hyb_life": "Defence + life",
+  "hyb_mana": "Defence + mana",
+  "spirit": "Spirit",
+  "ms": "Movement speed",
+  "fire": "Fire res",
+  "cold": "Cold res",
+  "light": "Lightning res",
+  "chaos": "Chaos res",
+  "allres": "All ele res",
+  "dual_chaos": "Ele + chaos res",
+  "rarity_p": "Rarity (prefix)",
+  "rarity_s": "Rarity (suffix)",
+  "phys": "Flat physical",
+  "fired": "Flat fire",
+  "coldd": "Flat cold",
+  "lightd": "Flat lightning",
+  "spell_lv": "+ Spell skills",
+  "melee_lv": "+ Melee skills",
+  "proj_lv": "+ Projectile skills",
+  "minion_lv": "+ Minion skills",
+  "trap_lv": "+ Trap skills",
+  "all_lv": "+ All skills",
+  "all_q": "Quality of all skills",
+  "ele_spell_lv": "+ Element spells",
+  "chaos_spell_lv": "+ Chaos spells",
+  "bolts": "Extra bolts",
+  "ailment": "Ailment magnitude",
+  "flamm": "Flammability",
+  "nadecd": "Grenade cooldown",
+  "accuracy": "Accuracy",
+  "lifeleech": "Life leech",
+  "manaleech": "Mana leech",
+  "rage": "Maximum rage",
+  "presence": "Presence area",
+  "infusion": "Elemental infusion",
+  "crit": "Critical chance",
+  "critm": "Critical damage",
+  "attackspeed": "Attack speed",
+  "castspeed": "Cast speed",
+  "spellmore": "% more spell damage",
+  "spellmore_mana": "Spell damage + mana",
+  "gain_ele": "Gain as extra element",
+  "gain_chaos": "Gain as extra chaos",
+  "spellcrit": "Spell critical chance",
+  "spellcritm": "Spell critical damage",
+  "twoproj": "Two extra projectiles",
+  "str": "Strength",
+  "dex": "Dexterity",
+  "int": "Intelligence",
+  "allattr": "All attributes",
+  "deflect": "Deflection",
+  "es_recharge": "ES recharge rate",
+  "armour_ele": "Armour vs elements",
+  "block": "Block chance",
+  "maxres1": "Max resistance",
+  "maxres_ele": "Max all ele res",
+  "maxres_all": "Max all res",
+  "maxblock": "Max block",
+  "arrow": "Extra projectile",
+  "atkcrit": "Attack crit chance",
+  "atkcritm": "Attack crit damage",
+  "bowdmg": "Bow damage",
+  "spiritpct": "% Spirit",
+  "spirit_mana": "Spirit + mana",
+  "ally_dmg": "Ally damage",
+  "ally_flat": "Ally flat damage",
+  "ally_as": "Ally attack speed",
+  "minion_life": "Minion life",
+  "w_phys": "Flat physical",
+  "w_physp": "% physical",
+  "w_hyb": "Physical + accuracy",
+  "w_fire": "Flat fire",
+  "w_cold": "Flat cold",
+  "w_light": "Flat lightning",
+  "w_as": "Attack speed",
+  "w_crit": "Critical chance",
+  "w_critm": "Critical damage",
+  "esp_g": "% Energy shield",
+  "es_g": "Energy shield",
+  "lifepct": "% Life",
+  "chaosp": "% Chaos damage",
+  "firep": "% Fire damage",
+  "coldp": "% Cold damage",
+  "lightp": "% Lightning damage",
+  "eleatk": "% Elemental attack damage",
+  "physred": "Physical reduction",
+  "spiritres": "Spirit efficiency"
+ },
+ "combos": [
+  {
+   "slot": "ring",
+   "name": "Attack ring with chaos res",
+   "bonus": 1.5,
+   "why": "Two flat damage rolls plus the rarest resistance. Attack rings are the most traded valuable rare.",
+   "need": [
+    {
+     "any": [
+      "phys",
+      "fired",
+      "coldd",
+      "lightd"
+     ],
+     "n": 2,
+     "q": 0.7
+    },
+    {
+     "any": [
+      "chaos"
+     ],
+     "n": 1,
+     "q": 0.62
+    }
+   ]
+  },
+  {
+   "slot": "ring",
+   "name": "Attack ring",
+   "bonus": 1.4,
+   "why": "Two flat damage rolls and a resistance or rarity suffix. Bow, dagger and sword builds all buy these.",
+   "need": [
+    {
+     "any": [
+      "phys",
+      "fired",
+      "coldd",
+      "lightd"
+     ],
+     "n": 2,
+     "q": 0.7
+    },
+    {
+     "any": [
+      "fire",
+      "cold",
+      "light",
+      "allres",
+      "chaos",
+      "dual_chaos",
+      "rarity_s"
+     ],
+     "n": 1,
+     "q": 0.62
+    }
+   ]
+  },
+  {
+   "slot": "ring",
+   "name": "Physical and life",
+   "bonus": 1.2,
+   "why": "Flat physical is the strongest single ring affix.",
+   "need": [
+    {
+     "any": [
+      "phys"
+     ],
+     "n": 1,
+     "q": 0.7
+    },
+    {
+     "any": [
+      "life"
+     ],
+     "n": 1,
+     "q": 0.62
+    },
+    {
+     "any": [
+      "fire",
+      "cold",
+      "light",
+      "allres",
+      "chaos",
+      "dual_chaos"
+     ],
+     "n": 1,
+     "q": 0.62
+    }
+   ]
+  },
+  {
+   "slot": "ring",
+   "name": "Life and chaos res",
+   "bonus": 1.2,
+   "why": "Chaos resistance is scarce, and life fits every build that is not on Chaos Inoculation.",
+   "need": [
+    {
+     "any": [
+      "chaos"
+     ],
+     "n": 1,
+     "q": 0.62
+    },
+    {
+     "any": [
+      "life"
+     ],
+     "n": 1,
+     "q": 0.62
+    },
+    {
+     "any": [
+      "fire",
+      "cold",
+      "light",
+      "allres"
+     ],
+     "n": 1,
+     "q": 0.62
+    }
+   ]
+  },
+  {
+   "slot": "ring",
+   "name": "Triple resistance",
+   "bonus": 1.2,
+   "why": "Caps a character in one slot. Demand drops later in a league.",
+   "need": [
+    {
+     "any": [
+      "fire",
+      "cold",
+      "light",
+      "allres",
+      "chaos",
+      "dual_chaos"
+     ],
+     "n": 3,
+     "q": 0.7
+    }
+   ]
+  },
+  {
+   "slot": "ring",
+   "name": "Double rarity",
+   "bonus": 3.0,
+   "why": "Both rarity affixes, best on a Gold Ring.",
+   "need": [
+    {
+     "any": [
+      "rarity_p"
+     ],
+     "n": 1,
+     "q": 0.8
+    },
+    {
+     "any": [
+      "rarity_s"
+     ],
+     "n": 1,
+     "q": 0.8
+    }
+   ]
+  },
+  {
+   "slot": "ring",
+   "name": "Chaos caster ring",
+   "bonus": 1.6,
+   "why": "Cast speed and chaos damage are worth more together than apart in live listings.",
+   "need": [
+    {
+     "any": [
+      "castspeed"
+     ],
+     "n": 1,
+     "q": 0.62
+    },
+    {
+     "any": [
+      "chaosp"
+     ],
+     "n": 1,
+     "q": 0.62
+    }
+   ]
+  },
+  {
+   "slot": "amulet",
+   "name": "+3 skills, Spirit and crit",
+   "bonus": 2.8,
+   "why": "The chase amulet for attack and spell builds.",
+   "need": [
+    {
+     "any": [
+      "proj_lv",
+      "melee_lv",
+      "spell_lv",
+      "minion_lv",
+      "all_lv",
+      "trap_lv"
+     ],
+     "n": 1,
+     "q": 0.95
+    },
+    {
+     "any": [
+      "spirit"
+     ],
+     "n": 1,
+     "q": 0.8
+    },
+    {
+     "any": [
+      "crit",
+      "critm"
+     ],
+     "n": 1,
+     "q": 0.7
+    }
+   ]
+  },
+  {
+   "slot": "amulet",
+   "name": "+3 skills and Spirit",
+   "bonus": 2.4,
+   "why": "+3 drives the price. Spirit on the same amulet is what buyers filter for.",
+   "need": [
+    {
+     "any": [
+      "proj_lv",
+      "melee_lv",
+      "spell_lv",
+      "minion_lv",
+      "all_lv",
+      "trap_lv"
+     ],
+     "n": 1,
+     "q": 0.95
+    },
+    {
+     "any": [
+      "spirit"
+     ],
+     "n": 1,
+     "q": 0.8
+    }
+   ]
+  },
+  {
+   "slot": "amulet",
+   "name": "Minion levels and Spirit",
+   "bonus": 2.6,
+   "why": "Measured at 2.6 times either affix alone.",
+   "need": [
+    {
+     "any": [
+      "minion_lv"
+     ],
+     "n": 1,
+     "q": 0.6
+    },
+    {
+     "any": [
+      "spirit"
+     ],
+     "n": 1,
+     "q": 0.6
+    }
+   ]
+  },
+  {
+   "slot": "amulet",
+   "name": "+1 all skills with prefixes",
+   "bonus": 2.6,
+   "why": "Desecrated +1 to all skills on an amulet that already has Spirit or life.",
+   "need": [
+    {
+     "any": [
+      "all_lv"
+     ],
+     "n": 1,
+     "q": 0.9
+    },
+    {
+     "any": [
+      "spirit",
+      "life",
+      "esp_g"
+     ],
+     "n": 1,
+     "q": 0.7
+    }
+   ]
+  },
+  {
+   "slot": "amulet",
+   "name": "+3 skills and resistances",
+   "bonus": 1.3,
+   "why": "Any +3 with two useful suffixes.",
+   "need": [
+    {
+     "any": [
+      "proj_lv",
+      "melee_lv",
+      "spell_lv",
+      "minion_lv",
+      "all_lv",
+      "trap_lv"
+     ],
+     "n": 1,
+     "q": 0.95
+    },
+    {
+     "any": [
+      "fire",
+      "cold",
+      "light",
+      "allres",
+      "chaos",
+      "dual_chaos",
+      "allattr",
+      "rarity_s",
+      "crit",
+      "critm"
+     ],
+     "n": 2,
+     "q": 0.62
+    }
+   ]
+  },
+  {
+   "slot": "amulet",
+   "name": "+3 to a skill type",
+   "bonus": 1.0,
+   "why": "The one stat that makes an amulet worth checking at all.",
+   "need": [
+    {
+     "any": [
+      "proj_lv",
+      "melee_lv",
+      "spell_lv",
+      "minion_lv",
+      "all_lv",
+      "trap_lv"
+     ],
+     "n": 1,
+     "q": 0.95
+    }
+   ]
+  },
+  {
+   "slot": "amulet",
+   "name": "Crit and all resistances",
+   "bonus": 1.2,
+   "why": "A fallback for builds that get levels elsewhere.",
+   "need": [
+    {
+     "any": [
+      "crit",
+      "critm"
+     ],
+     "n": 1,
+     "q": 0.75
+    },
+    {
+     "any": [
+      "allres",
+      "chaos"
+     ],
+     "n": 1,
+     "q": 0.7
+    },
+    {
+     "any": [
+      "spirit",
+      "life",
+      "esp_g",
+      "es_g"
+     ],
+     "n": 1,
+     "q": 0.62
+    }
+   ]
+  },
+  {
+   "slot": "belt",
+   "name": "Life, chaos and two resistances",
+   "bonus": 1.4,
+   "why": "Everything a belt can give a defensive build.",
+   "need": [
+    {
+     "any": [
+      "life",
+      "es_g"
+     ],
+     "n": 1,
+     "q": 0.7
+    },
+    {
+     "any": [
+      "chaos"
+     ],
+     "n": 1,
+     "q": 0.62
+    },
+    {
+     "any": [
+      "fire",
+      "cold",
+      "light"
+     ],
+     "n": 2,
+     "q": 0.62
+    }
+   ]
+  },
+  {
+   "slot": "belt",
+   "name": "Life and triple resistance",
+   "bonus": 1.3,
+   "why": "The standard endgame belt.",
+   "need": [
+    {
+     "any": [
+      "life",
+      "es_g"
+     ],
+     "n": 1,
+     "q": 0.7
+    },
+    {
+     "any": [
+      "fire",
+      "cold",
+      "light"
+     ],
+     "n": 3,
+     "q": 0.62
+    }
+   ]
+  },
+  {
+   "slot": "belt",
+   "name": "Life, Strength and two resistances",
+   "bonus": 1.2,
+   "why": "Strength is worth almost four times on belts.",
+   "need": [
+    {
+     "any": [
+      "life"
+     ],
+     "n": 1,
+     "q": 0.62
+    },
+    {
+     "any": [
+      "str"
+     ],
+     "n": 1,
+     "q": 0.7
+    },
+    {
+     "any": [
+      "fire",
+      "cold",
+      "light",
+      "chaos"
+     ],
+     "n": 2,
+     "q": 0.62
+    }
+   ]
+  },
+  {
+   "slot": "belt",
+   "name": "Two resistances and life",
+   "bonus": 1.0,
+   "why": "Quick sale, low price.",
+   "need": [
+    {
+     "any": [
+      "life",
+      "es_g"
+     ],
+     "n": 1,
+     "q": 0.62
+    },
+    {
+     "any": [
+      "fire",
+      "cold",
+      "light",
+      "allres",
+      "chaos",
+      "dual_chaos"
+     ],
+     "n": 2,
+     "q": 0.62
+    }
+   ]
+  },
+  {
+   "slot": "boots",
+   "name": "35% speed, two resistances, defence",
+   "bonus": 1.6,
+   "why": "Top movement speed with a usable shell.",
+   "need": [
+    {
+     "any": [
+      "ms"
+     ],
+     "n": 1,
+     "q": 0.99
+    },
+    {
+     "any": [
+      "fire",
+      "cold",
+      "light",
+      "allres",
+      "chaos",
+      "dual_chaos"
+     ],
+     "n": 2,
+     "q": 0.62
+    },
+    {
+     "any": [
+      "flat_def",
+      "pct_def",
+      "hyb_base",
+      "hyb_life"
+     ],
+     "n": 1,
+     "q": 0.62
+    }
+   ]
+  },
+  {
+   "slot": "boots",
+   "name": "30% speed and two resistances",
+   "bonus": 1.4,
+   "why": "The most common good boots. They sell fast.",
+   "need": [
+    {
+     "any": [
+      "ms"
+     ],
+     "n": 1,
+     "q": 0.85
+    },
+    {
+     "any": [
+      "fire",
+      "cold",
+      "light",
+      "allres",
+      "chaos",
+      "dual_chaos"
+     ],
+     "n": 2,
+     "q": 0.62
+    }
+   ]
+  },
+  {
+   "slot": "boots",
+   "name": "Defence boots without speed",
+   "bonus": 1.6,
+   "why": "High defence and three resistances still sell without movement speed.",
+   "need": [
+    {
+     "any": [
+      "flat_def",
+      "pct_def",
+      "hyb_base",
+      "hyb_life"
+     ],
+     "n": 2,
+     "q": 0.8
+    },
+    {
+     "any": [
+      "fire",
+      "cold",
+      "light",
+      "allres",
+      "chaos",
+      "dual_chaos"
+     ],
+     "n": 2,
+     "q": 0.7
+    }
+   ]
+  },
+  {
+   "slot": "boots",
+   "name": "30% speed and life",
+   "bonus": 1.2,
+   "why": "Entry level boots.",
+   "need": [
+    {
+     "any": [
+      "ms"
+     ],
+     "n": 1,
+     "q": 0.85
+    },
+    {
+     "any": [
+      "life"
+     ],
+     "n": 1,
+     "q": 0.62
+    },
+    {
+     "any": [
+      "fire",
+      "cold",
+      "light",
+      "allres",
+      "chaos",
+      "dual_chaos"
+     ],
+     "n": 1,
+     "q": 0.62
+    }
+   ]
+  },
+  {
+   "slot": "gloves",
+   "name": "+2 melee and attack speed",
+   "bonus": 2.2,
+   "why": "Skill levels and speed on one pair. Wanted by the most played class.",
+   "need": [
+    {
+     "any": [
+      "melee_lv"
+     ],
+     "n": 1,
+     "q": 0.95
+    },
+    {
+     "any": [
+      "attackspeed"
+     ],
+     "n": 1,
+     "q": 0.62
+    }
+   ]
+  },
+  {
+   "slot": "gloves",
+   "name": "Two flat damage and attack speed",
+   "bonus": 2.3,
+   "why": "Attack gloves for bows, daggers and quarterstaves.",
+   "need": [
+    {
+     "any": [
+      "phys",
+      "fired",
+      "coldd",
+      "lightd"
+     ],
+     "n": 2,
+     "q": 0.7
+    },
+    {
+     "any": [
+      "attackspeed"
+     ],
+     "n": 1,
+     "q": 0.7
+    }
+   ]
+  },
+  {
+   "slot": "gloves",
+   "name": "Flat damage and crit",
+   "bonus": 1.6,
+   "why": "Cheaper attack gloves.",
+   "need": [
+    {
+     "any": [
+      "phys",
+      "fired",
+      "coldd",
+      "lightd"
+     ],
+     "n": 1,
+     "q": 0.7
+    },
+    {
+     "any": [
+      "crit"
+     ],
+     "n": 1,
+     "q": 0.7
+    },
+    {
+     "any": [
+      "attackspeed",
+      "fire",
+      "cold",
+      "light",
+      "allres",
+      "chaos",
+      "dual_chaos"
+     ],
+     "n": 1,
+     "q": 0.62
+    }
+   ]
+  },
+  {
+   "slot": "gloves",
+   "name": "Life or defence, two resistances",
+   "bonus": 1.3,
+   "why": "Defensive filler that still moves.",
+   "need": [
+    {
+     "any": [
+      "life",
+      "flat_def",
+      "pct_def",
+      "hyb_base",
+      "hyb_life"
+     ],
+     "n": 1,
+     "q": 0.7
+    },
+    {
+     "any": [
+      "fire",
+      "cold",
+      "light",
+      "allres",
+      "chaos",
+      "dual_chaos"
+     ],
+     "n": 2,
+     "q": 0.62
+    }
+   ]
+  },
+  {
+   "slot": "helmet",
+   "name": "Top defence and two resistances",
+   "bonus": 2.2,
+   "why": "High energy shield drives helmet prices, and resistances finish it.",
+   "need": [
+    {
+     "any": [
+      "flat_def",
+      "pct_def",
+      "hyb_base",
+      "hyb_life"
+     ],
+     "n": 2,
+     "q": 0.85
+    },
+    {
+     "any": [
+      "fire",
+      "cold",
+      "light",
+      "allres",
+      "chaos",
+      "dual_chaos"
+     ],
+     "n": 2,
+     "q": 0.62
+    }
+   ]
+  },
+  {
+   "slot": "helmet",
+   "name": "Triple top defence",
+   "bonus": 4.2,
+   "why": "Three defence prefixes. Sells without resistances, because the suffixes are the easy half.",
+   "need": [
+    {
+     "any": [
+      "flat_def",
+      "pct_def",
+      "hyb_base",
+      "hyb_life",
+      "hyb_mana"
+     ],
+     "n": 3,
+     "q": 0.85
+    }
+   ]
+  },
+  {
+   "slot": "helmet",
+   "name": "+2 minions and defence",
+   "bonus": 2.2,
+   "why": "Minion helmets sell to crafters and summoners.",
+   "need": [
+    {
+     "any": [
+      "minion_lv"
+     ],
+     "n": 1,
+     "q": 0.95
+    },
+    {
+     "any": [
+      "flat_def",
+      "pct_def",
+      "hyb_base",
+      "hyb_life"
+     ],
+     "n": 1,
+     "q": 0.8
+    }
+   ]
+  },
+  {
+   "slot": "helmet",
+   "name": "Defence and crit",
+   "bonus": 1.7,
+   "why": "Crit builds have few other slots for it.",
+   "need": [
+    {
+     "any": [
+      "flat_def",
+      "pct_def",
+      "hyb_base",
+      "hyb_life"
+     ],
+     "n": 1,
+     "q": 0.8
+    },
+    {
+     "any": [
+      "crit"
+     ],
+     "n": 1,
+     "q": 0.8
+    },
+    {
+     "any": [
+      "fire",
+      "cold",
+      "light",
+      "allres",
+      "chaos",
+      "dual_chaos"
+     ],
+     "n": 1,
+     "q": 0.62
+    }
+   ]
+  },
+  {
+   "slot": "helmet",
+   "name": "Defence and double rarity",
+   "bonus": 2.0,
+   "why": "Farming helmet.",
+   "need": [
+    {
+     "any": [
+      "rarity_p"
+     ],
+     "n": 1,
+     "q": 0.8
+    },
+    {
+     "any": [
+      "rarity_s"
+     ],
+     "n": 1,
+     "q": 0.8
+    },
+    {
+     "any": [
+      "flat_def",
+      "pct_def",
+      "hyb_base",
+      "hyb_life"
+     ],
+     "n": 1,
+     "q": 0.62
+    }
+   ]
+  },
+  {
+   "slot": "helmet",
+   "name": "Life and two resistances",
+   "bonus": 1.4,
+   "why": "Budget helmet.",
+   "need": [
+    {
+     "any": [
+      "life",
+      "hyb_life"
+     ],
+     "n": 1,
+     "q": 0.7
+    },
+    {
+     "any": [
+      "fire",
+      "cold",
+      "light",
+      "allres",
+      "chaos",
+      "dual_chaos"
+     ],
+     "n": 2,
+     "q": 0.62
+    }
+   ]
+  },
+  {
+   "slot": "body",
+   "name": "Spirit and top defence",
+   "bonus": 1.9,
+   "why": "High Spirit with a defence pair on one chest.",
+   "need": [
+    {
+     "any": [
+      "spirit"
+     ],
+     "n": 1,
+     "q": 0.85
+    },
+    {
+     "any": [
+      "flat_def",
+      "pct_def",
+      "hyb_base",
+      "hyb_life"
+     ],
+     "n": 2,
+     "q": 0.75
+    }
+   ]
+  },
+  {
+   "slot": "body",
+   "name": "Triple defence and two resistances",
+   "bonus": 3.4,
+   "why": "The chest everyone crafts towards.",
+   "need": [
+    {
+     "any": [
+      "flat_def",
+      "pct_def",
+      "hyb_base"
+     ],
+     "n": 3,
+     "q": 0.8
+    },
+    {
+     "any": [
+      "fire",
+      "cold",
+      "light",
+      "allres",
+      "chaos",
+      "dual_chaos"
+     ],
+     "n": 2,
+     "q": 0.62
+    }
+   ]
+  },
+  {
+   "slot": "body",
+   "name": "Triple top defence",
+   "bonus": 4.5,
+   "why": "Three defence prefixes with the suffixes still to do.",
+   "need": [
+    {
+     "any": [
+      "flat_def",
+      "pct_def",
+      "hyb_base"
+     ],
+     "n": 3,
+     "q": 0.85
+    }
+   ]
+  },
+  {
+   "slot": "body",
+   "name": "Defence pair and two resistances",
+   "bonus": 2.2,
+   "why": "Solid mapping chest.",
+   "need": [
+    {
+     "any": [
+      "flat_def",
+      "pct_def",
+      "hyb_base",
+      "hyb_life"
+     ],
+     "n": 2,
+     "q": 0.75
+    },
+    {
+     "any": [
+      "fire",
+      "cold",
+      "light",
+      "allres",
+      "chaos",
+      "dual_chaos",
+      "deflect",
+      "armour_ele"
+     ],
+     "n": 2,
+     "q": 0.62
+    }
+   ]
+  },
+  {
+   "slot": "body",
+   "name": "Spirit and two resistances",
+   "bonus": 1.2,
+   "why": "Spirit sells the chest even on a weak shell.",
+   "need": [
+    {
+     "any": [
+      "spirit"
+     ],
+     "n": 1,
+     "q": 0.75
+    },
+    {
+     "any": [
+      "fire",
+      "cold",
+      "light",
+      "allres",
+      "chaos",
+      "dual_chaos"
+     ],
+     "n": 2,
+     "q": 0.62
+    }
+   ]
+  },
+  {
+   "slot": "shield",
+   "name": "Block, defence and max resistance",
+   "bonus": 2.2,
+   "why": "Block shields with maximum resistance are build-defining.",
+   "need": [
+    {
+     "any": [
+      "block"
+     ],
+     "n": 1,
+     "q": 0.8
+    },
+    {
+     "any": [
+      "flat_def",
+      "pct_def",
+      "hyb_base",
+      "hyb_life"
+     ],
+     "n": 1,
+     "q": 0.62
+    },
+    {
+     "any": [
+      "maxres1",
+      "maxres_ele",
+      "maxres_all",
+      "maxblock"
+     ],
+     "n": 1,
+     "q": 0.62
+    }
+   ]
+  },
+  {
+   "slot": "shield",
+   "name": "Life, block and two resistances",
+   "bonus": 1.3,
+   "why": "Standard defensive shield.",
+   "need": [
+    {
+     "any": [
+      "life",
+      "flat_def",
+      "pct_def",
+      "hyb_base",
+      "hyb_life"
+     ],
+     "n": 1,
+     "q": 0.7
+    },
+    {
+     "any": [
+      "block"
+     ],
+     "n": 1,
+     "q": 0.7
+    },
+    {
+     "any": [
+      "fire",
+      "cold",
+      "light",
+      "allres",
+      "chaos",
+      "dual_chaos"
+     ],
+     "n": 2,
+     "q": 0.62
+    }
+   ]
+  },
+  {
+   "slot": "focus",
+   "name": "+1 spells, more damage, cast speed",
+   "bonus": 2.8,
+   "why": "Damage focus for casters.",
+   "need": [
+    {
+     "any": [
+      "spell_lv"
+     ],
+     "n": 1,
+     "q": 0.62
+    },
+    {
+     "any": [
+      "spellmore",
+      "pct_def",
+      "flat_def"
+     ],
+     "n": 1,
+     "q": 0.7
+    },
+    {
+     "any": [
+      "castspeed",
+      "spellcrit",
+      "spellcritm"
+     ],
+     "n": 1,
+     "q": 0.7
+    }
+   ]
+  },
+  {
+   "slot": "focus",
+   "name": "Energy shield and spell crit",
+   "bonus": 1.5,
+   "why": "Defence with one caster suffix.",
+   "need": [
+    {
+     "any": [
+      "flat_def",
+      "pct_def",
+      "hyb_base",
+      "hyb_life"
+     ],
+     "n": 1,
+     "q": 0.8
+    },
+    {
+     "any": [
+      "castspeed",
+      "spellcrit",
+      "spellcritm"
+     ],
+     "n": 1,
+     "q": 0.7
+    }
+   ]
+  },
+  {
+   "slot": "quiver",
+   "name": "+1 projectiles, attack speed, flat damage",
+   "bonus": 1.8,
+   "why": "Levels, speed and added damage is the full bow package.",
+   "need": [
+    {
+     "any": [
+      "proj_lv",
+      "arrow"
+     ],
+     "n": 1,
+     "q": 0.62
+    },
+    {
+     "any": [
+      "attackspeed"
+     ],
+     "n": 1,
+     "q": 0.7
+    },
+    {
+     "any": [
+      "phys",
+      "fired",
+      "coldd",
+      "lightd",
+      "bowdmg"
+     ],
+     "n": 1,
+     "q": 0.7
+    }
+   ]
+  },
+  {
+   "slot": "quiver",
+   "name": "Bow damage and flat damage",
+   "bonus": 1.5,
+   "why": "The two dearest prefixes on live quiver listings.",
+   "need": [
+    {
+     "any": [
+      "bowdmg"
+     ],
+     "n": 1,
+     "q": 0.75
+    },
+    {
+     "any": [
+      "phys",
+      "fired",
+      "coldd",
+      "lightd"
+     ],
+     "n": 1,
+     "q": 0.75
+    }
+   ]
+  },
+  {
+   "slot": "quiver",
+   "name": "Attack speed and crit",
+   "bonus": 1.9,
+   "why": "Bow quiver for crit builds.",
+   "need": [
+    {
+     "any": [
+      "attackspeed"
+     ],
+     "n": 1,
+     "q": 0.7
+    },
+    {
+     "any": [
+      "atkcrit",
+      "atkcritm"
+     ],
+     "n": 1,
+     "q": 0.7
+    },
+    {
+     "any": [
+      "phys",
+      "fired",
+      "coldd",
+      "lightd",
+      "bowdmg"
+     ],
+     "n": 1,
+     "q": 0.62
+    }
+   ]
+  },
+  {
+   "slot": "caster",
+   "name": "Skill levels, more damage, cast speed",
+   "bonus": 3.4,
+   "why": "The three stats every caster weapon is searched by.",
+   "need": [
+    {
+     "any": [
+      "spell_lv",
+      "ele_spell_lv",
+      "chaos_spell_lv"
+     ],
+     "n": 1,
+     "q": 0.75
+    },
+    {
+     "any": [
+      "spellmore",
+      "spellmore_mana"
+     ],
+     "n": 1,
+     "q": 0.7
+    },
+    {
+     "any": [
+      "castspeed"
+     ],
+     "n": 1,
+     "q": 0.7
+    }
+   ]
+  },
+  {
+   "slot": "caster",
+   "name": "Skill levels and extra damage",
+   "bonus": 2.8,
+   "why": "Levels with gain-as-extra damage.",
+   "need": [
+    {
+     "any": [
+      "spell_lv",
+      "ele_spell_lv",
+      "chaos_spell_lv"
+     ],
+     "n": 1,
+     "q": 0.75
+    },
+    {
+     "any": [
+      "gain_ele",
+      "gain_chaos",
+      "spellmore"
+     ],
+     "n": 1,
+     "q": 0.7
+    }
+   ]
+  },
+  {
+   "slot": "caster",
+   "name": "Skill levels and one suffix",
+   "bonus": 1.9,
+   "why": "Enough to sell or to finish.",
+   "need": [
+    {
+     "any": [
+      "spell_lv",
+      "ele_spell_lv",
+      "chaos_spell_lv"
+     ],
+     "n": 1,
+     "q": 0.75
+    },
+    {
+     "any": [
+      "castspeed",
+      "spellcrit",
+      "spellcritm",
+      "twoproj"
+     ],
+     "n": 1,
+     "q": 0.7
+    }
+   ]
+  },
+  {
+   "slot": "sceptre",
+   "name": "+4 minions and Spirit",
+   "bonus": 2.4,
+   "why": "The summoner sceptre.",
+   "need": [
+    {
+     "any": [
+      "minion_lv"
+     ],
+     "n": 1,
+     "q": 0.75
+    },
+    {
+     "any": [
+      "spiritpct",
+      "spirit_mana"
+     ],
+     "n": 1,
+     "q": 0.7
+    }
+   ]
+  },
+  {
+   "slot": "sceptre",
+   "name": "Spirit and ally damage",
+   "bonus": 1.6,
+   "why": "Buff sceptre.",
+   "need": [
+    {
+     "any": [
+      "spiritpct"
+     ],
+     "n": 1,
+     "q": 0.75
+    },
+    {
+     "any": [
+      "ally_dmg",
+      "ally_flat",
+      "ally_as"
+     ],
+     "n": 1,
+     "q": 0.7
+    }
+   ]
+  },
+  {
+   "slot": "crossbow",
+   "name": "Physical and fire with skill levels",
+   "bonus": 2.8,
+   "why": "What Incendiary Shot and Oil Grenade Gemlings search for. Only physical and fire damage feed the ignite.",
+   "need": [
+    {
+     "any": [
+      "w_fire"
+     ],
+     "n": 1,
+     "q": 0.7
+    },
+    {
+     "any": [
+      "w_physp",
+      "w_phys",
+      "w_hyb"
+     ],
+     "n": 1,
+     "q": 0.7
+    },
+    {
+     "any": [
+      "proj_lv"
+     ],
+     "n": 1,
+     "q": 0.75
+    }
+   ]
+  },
+  {
+   "slot": "crossbow",
+   "name": "Fire crossbow",
+   "bonus": 1.4,
+   "why": "Flat fire is the most valuable crossbow affix in live listings.",
+   "need": [
+    {
+     "any": [
+      "w_fire"
+     ],
+     "n": 1,
+     "q": 0.8
+    },
+    {
+     "any": [
+      "proj_lv",
+      "ailment",
+      "w_as",
+      "eleatk"
+     ],
+     "n": 1,
+     "q": 0.7
+    }
+   ]
+  },
+  {
+   "slot": "crossbow",
+   "name": "Triple physical",
+   "bonus": 1.6,
+   "why": "The generic high damage crossbow for any build.",
+   "need": [
+    {
+     "any": [
+      "w_phys"
+     ],
+     "n": 1,
+     "q": 0.75
+    },
+    {
+     "any": [
+      "w_physp"
+     ],
+     "n": 1,
+     "q": 0.75
+    },
+    {
+     "any": [
+      "w_hyb"
+     ],
+     "n": 1,
+     "q": 0.75
+    }
+   ]
+  },
+  {
+   "slot": "crossbow",
+   "name": "Double elemental",
+   "bonus": 1.0,
+   "why": "Bolt builds that convert or scale elements. Worth less to ignite builds.",
+   "need": [
+    {
+     "any": [
+      "w_fire",
+      "w_light",
+      "w_cold"
+     ],
+     "n": 2,
+     "q": 0.7
+    },
+    {
+     "any": [
+      "proj_lv",
+      "eleatk",
+      "w_as",
+      "w_crit"
+     ],
+     "n": 1,
+     "q": 0.6
+    }
+   ]
+  },
+  {
+   "slot": "crossbow",
+   "name": "Physical with skill levels",
+   "bonus": 1.3,
+   "why": "Two physical prefixes and a high skill level suffix.",
+   "need": [
+    {
+     "any": [
+      "w_physp",
+      "w_phys",
+      "w_hyb"
+     ],
+     "n": 2,
+     "q": 0.75
+    },
+    {
+     "any": [
+      "proj_lv"
+     ],
+     "n": 1,
+     "q": 0.75
+    }
+   ]
+  },
+  {
+   "slot": "bow",
+   "name": "Physical with skill levels",
+   "bonus": 1.6,
+   "why": "Snipe and Gas Arrow bows.",
+   "need": [
+    {
+     "any": [
+      "w_phys",
+      "w_physp",
+      "w_hyb"
+     ],
+     "n": 2,
+     "q": 0.75
+    },
+    {
+     "any": [
+      "proj_lv",
+      "arrow"
+     ],
+     "n": 1,
+     "q": 0.75
+    }
+   ]
+  },
+  {
+   "slot": "bow",
+   "name": "Triple physical",
+   "bonus": 1.6,
+   "why": "Priced by final DPS.",
+   "need": [
+    {
+     "any": [
+      "w_phys"
+     ],
+     "n": 1,
+     "q": 0.75
+    },
+    {
+     "any": [
+      "w_physp"
+     ],
+     "n": 1,
+     "q": 0.75
+    },
+    {
+     "any": [
+      "w_hyb"
+     ],
+     "n": 1,
+     "q": 0.75
+    }
+   ]
+  },
+  {
+   "slot": "bow",
+   "name": "Double elemental with a damage suffix",
+   "bonus": 1.4,
+   "why": "Elemental bows.",
+   "need": [
+    {
+     "any": [
+      "w_fire",
+      "w_light",
+      "w_cold"
+     ],
+     "n": 2,
+     "q": 0.75
+    },
+    {
+     "any": [
+      "proj_lv",
+      "arrow",
+      "w_as",
+      "w_crit"
+     ],
+     "n": 1,
+     "q": 0.7
+    }
+   ]
+  },
+  {
+   "slot": "weapon",
+   "name": "Triple physical",
+   "bonus": 1.8,
+   "why": "The most played build this league uses two of these.",
+   "need": [
+    {
+     "any": [
+      "w_phys"
+     ],
+     "n": 1,
+     "q": 0.75
+    },
+    {
+     "any": [
+      "w_physp"
+     ],
+     "n": 1,
+     "q": 0.75
+    },
+    {
+     "any": [
+      "w_hyb"
+     ],
+     "n": 1,
+     "q": 0.75
+    }
+   ]
+  },
+  {
+   "slot": "weapon",
+   "name": "Physical with skill levels",
+   "bonus": 1.6,
+   "why": "Two physical prefixes and melee skill levels.",
+   "need": [
+    {
+     "any": [
+      "w_phys",
+      "w_physp",
+      "w_hyb"
+     ],
+     "n": 2,
+     "q": 0.75
+    },
+    {
+     "any": [
+      "melee_lv"
+     ],
+     "n": 1,
+     "q": 0.75
+    }
+   ]
+  },
+  {
+   "slot": "weapon",
+   "name": "Double elemental with crit or speed",
+   "bonus": 1.3,
+   "why": "Elemental two-handers.",
+   "need": [
+    {
+     "any": [
+      "w_fire",
+      "w_light",
+      "w_cold"
+     ],
+     "n": 2,
+     "q": 0.75
+    },
+    {
+     "any": [
+      "w_crit",
+      "w_as",
+      "melee_lv"
+     ],
+     "n": 1,
+     "q": 0.7
+    }
+   ]
+  },
+  {
+   "slot": "onehand",
+   "name": "Triple physical",
+   "bonus": 2.2,
+   "why": "Measured at 2.5 times the affixes alone on one-handed swords.",
+   "need": [
+    {
+     "any": [
+      "w_phys"
+     ],
+     "n": 1,
+     "q": 0.75
+    },
+    {
+     "any": [
+      "w_physp"
+     ],
+     "n": 1,
+     "q": 0.75
+    },
+    {
+     "any": [
+      "w_hyb"
+     ],
+     "n": 1,
+     "q": 0.75
+    }
+   ]
+  },
+  {
+   "slot": "onehand",
+   "name": "Damage, crit and attack speed",
+   "bonus": 1.8,
+   "why": "Dagger and sword crit builds.",
+   "need": [
+    {
+     "any": [
+      "w_phys",
+      "w_physp",
+      "w_hyb",
+      "w_fire",
+      "w_light",
+      "w_cold"
+     ],
+     "n": 2,
+     "q": 0.75
+    },
+    {
+     "any": [
+      "w_crit",
+      "w_critm"
+     ],
+     "n": 1,
+     "q": 0.75
+    },
+    {
+     "any": [
+      "w_as"
+     ],
+     "n": 1,
+     "q": 0.75
+    }
+   ]
+  },
+  {
+   "slot": "onehand",
+   "name": "Double elemental with a damage suffix",
+   "bonus": 1.4,
+   "why": "Elemental one-handers.",
+   "need": [
+    {
+     "any": [
+      "w_fire",
+      "w_light",
+      "w_cold"
+     ],
+     "n": 2,
+     "q": 0.75
+    },
+    {
+     "any": [
+      "w_as",
+      "w_crit",
+      "melee_lv",
+      "proj_lv"
+     ],
+     "n": 1,
+     "q": 0.7
+    }
+   ]
+  }
+ ],
+ "dps": {
+  "ref": {
+   "Two Hand Sword": [
+    840,
+    645
+   ],
+   "One Hand Sword": [
+    675,
+    508
+   ],
+   "Dagger": [
+    620,
+    600
+   ],
+   "Bow": [
+    576,
+    440
+   ],
+   "Crossbow": [
+    850,
+    730
+   ],
+   "Quarterstaff": [
+    980,
+    640
+   ],
+   "Spear": [
+    690,
+    515
+   ],
+   "One Hand Mace": [
+    700,
+    470
+   ],
+   "Two Hand Mace": [
+    900,
+    580
+   ],
+   "Talisman": [
+    830,
+    590
+   ],
+   "Trap": [
+    840,
+    800
+   ],
+   "Claw": [
+    600,
+    540
+   ],
+   "Flail": [
+    540,
+    480
+   ],
+   "One Hand Axe": [
+    595,
+    500
+   ],
+   "Two Hand Axe": [
+    735,
+    560
+   ]
+  },
+  "demand": {
+   "Two Hand Sword": 1.6,
+   "Dagger": 1.35,
+   "Bow": 1.35,
+   "One Hand Sword": 1.2,
+   "Crossbow": 1.1,
+   "Quarterstaff": 1.0,
+   "Two Hand Mace": 1.0,
+   "Trap": 0.8,
+   "Talisman": 0.8,
+   "Spear": 0.8,
+   "One Hand Mace": 0.8,
+   "Claw": 0.6,
+   "Flail": 0.5,
+   "One Hand Axe": 0.5,
+   "Two Hand Axe": 0.5
+  },
+  "want": {
+   "Crossbow": {
+    "fire": 1.3,
+    "light": 1.0,
+    "cold": 0.7
+   },
+   "Bow": {
+    "cold": 0.9
+   },
+   "Two Hand Sword": {
+    "cold": 0.8
+   }
+  },
+  "anchor_ratio": 0.73,
+  "anchor_ex": 30,
+  "slope": 14.0,
+  "doubt": [
+   "Trap"
+  ],
+  "low": {
+   "ref": {
+    "One Hand Mace": 285,
+    "Talisman": 357,
+    "Trap": 365,
+    "Quarterstaff": 338,
+    "Two Hand Mace": 383,
+    "One Hand Sword": 274,
+    "Flail": 269,
+    "Claw": 292,
+    "One Hand Axe": 309,
+    "Two Hand Axe": 374
+   },
+   "w": [
+    0.07,
+    2.63,
+    9.62,
+    0.31
+   ]
+  }
+ },
+ "attr": {
+  "int_armour": 1.2,
+  "dex_int_armour": 1.3,
+  "dex_armour": 1.0,
+  "str_int_armour": 0.9,
+  "str_dex_armour": 0.85,
+  "str_armour": 0.8,
+  "str_dex_int_armour": 1.0
+ },
+ "base_tier": {
+  "0": 0.55,
+  "1": 1.35,
+  "2": 1.0,
+  "3": 0.8,
+  "4": 0.7
+ },
+ "damp": [
+  1,
+  1,
+  0.92,
+  0.85,
+  0.75,
+  0.65
+ ],
+ "keep": {
+  "boots": [
+   "ms"
+  ],
+  "amulet": [
+   "spirit",
+   "proj_lv",
+   "spell_lv",
+   "melee_lv",
+   "minion_lv"
+  ],
+  "caster": [
+   "spell_lv",
+   "ele_spell_lv",
+   "chaos_spell_lv",
+   "spellmore"
+  ],
+  "sceptre": [
+   "spiritpct",
+   "minion_lv",
+   "ally_dmg"
+  ],
+  "crossbow": [
+   "w_fire",
+   "w_light",
+   "proj_lv",
+   "w_physp"
+  ],
+  "bow": [
+   "w_physp",
+   "arrow",
+   "proj_lv"
+  ],
+  "weapon": [
+   "w_physp",
+   "melee_lv",
+   "w_fire",
+   "w_light"
+  ],
+  "onehand": [
+   "w_physp",
+   "melee_lv",
+   "w_as",
+   "w_crit"
+  ],
+  "helmet": [
+   "pct_def",
+   "flat_def",
+   "minion_lv"
+  ],
+  "body": [
+   "pct_def",
+   "flat_def",
+   "spirit"
+  ],
+  "gloves": [
+   "melee_lv",
+   "attackspeed"
+  ],
+  "ring": [
+   "phys",
+   "chaos"
+  ],
+  "belt": [
+   "chaos"
+  ],
+  "focus": [
+   "spellmore",
+   "pct_def"
+  ],
+  "quiver": [
+   "proj_lv",
+   "arrow"
+  ],
+  "shield": [
+   "block",
+   "maxres_ele"
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+# Once an hour: gets the prices from poe.ninja for everybody and leaves them on the branch "prices", where the app reads them.
+name: Prices
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: prices
+jobs:
+  prices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Get the prices
+        run: |
+          git clone -q --depth 1 "https://github.com/$GITHUB_REPOSITORY" src
+          git clone -q --depth 1 --branch prices "https://github.com/$GITHUB_REPOSITORY" old || mkdir old
+          mkdir out && cp old/*.json out/ 2>/dev/null || true
+          cd src && python3 -m assay.feed ../out
+      - name: Publish them
+        if: always()
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cd out && ls *.json
+          git init -q -b prices
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- *.json && git commit -q -m "Prices of $(date -u '+%Y-%m-%d %H:%M') UTC"
+          git push -q --force "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY" prices

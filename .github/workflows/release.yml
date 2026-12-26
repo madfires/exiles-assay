@@ -1,0 +1,22 @@
+# Makes a release out of the branch "upload", which holds the finished zip and its notes, and removes that branch afterwards.
+name: Release
+on:
+  push:
+    branches: [upload]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Release the zip
+        run: |
+          git clone -q --depth 1 --branch upload "https://github.com/$GH_REPO" up && cd up
+          f=$(ls Exiles-Assay-*.zip) && v=${f#Exiles-Assay-} && v=${v%.zip}
+          sha256sum -c zip.sha256
+          gh release create "v$v" "$f" --target main --title "Exile's Assay $v" --notes-file notes.md
+          gh api -X DELETE "repos/$GH_REPO/git/refs/heads/upload"
