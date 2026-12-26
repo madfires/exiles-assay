@@ -32,17 +32,18 @@ You can change every limit and the volume.
 
 ## What else it does
 
-| <img src="docs/tile-similar.jpg" width="180" alt="Magnifying glass"> | <img src="docs/tile-learning.jpg" width="180" alt="Open book"> | <img src="docs/tile-shop.jpg" width="180" alt="Market stall"> | <img src="docs/tile-local.jpg" width="180" alt="Padlock"> |
-| :-: | :-: | :-: | :-: |
-| **Find similar** | **Learning** | **My shop** | **On your PC** |
-| Shows what to enter in the game's market to find items like yours. | Copy priced items like yours, and the app adjusts its price for them. You turn it on and off. | Remembers what you put up for sale. Mark items as sold or not, and similar ones get better prices. | Items are priced on your PC. The app sends nothing about you or your items. |
+<table>
+  <tr>
+    <td width="25%" align="center" valign="top"><img src="docs/tile-similar.jpg" width="100%" alt="Magnifying glass"><br><b>Find similar</b><br>Shows what to enter in the game's market to find items like yours.</td>
+    <td width="25%" align="center" valign="top"><img src="docs/tile-learning.jpg" width="100%" alt="Open book"><br><b>Learning</b><br>Copy priced items like yours, and the app adjusts its price for them. You turn it on and off.</td>
+    <td width="25%" align="center" valign="top"><img src="docs/tile-shop.jpg" width="100%" alt="Market stall"><br><b>My shop</b><br>Remembers what you put up for sale. Mark items as sold or not, and similar ones get better prices.</td>
+    <td width="25%" align="center" valign="top"><img src="docs/tile-local.jpg" width="100%" alt="Padlock"><br><b>On your PC</b><br>Items are priced on your PC. The app sends nothing about you or your items.</td>
+  </tr>
+</table>
 
 There is also a tier list of the best stat combinations, a ledger of everything you checked, and a clipboard that holds several items at once.
 
-<p align="center">
-  <img src="docs/tier-list.jpg" width="49%" alt="The tier list, with prices of the best stat combinations">
-  <img src="docs/ledger.jpg" width="49%" alt="The ledger, with every item you checked and its price">
-</p>
+![The tier list, with prices of the best stat combinations](docs/tier-list.jpg)
 
 ## How good are the prices?
 
